@@ -1506,5 +1506,22 @@
     "url": "https://shopee.tw/product/56512833/25449615338"
    }
   ]
+ },
+ {
+  "slug": "discount-stack-guard",
+  "name": "Discount Stack Guard — Stacked Discount Margin Calculator for Shopify & Online Sellers",
+  "price_usd": 9,
+  "pain_point": "A 20% sale plus a welcome code plus an influencer code plus free shipping can quietly turn a healthy margin into a loss — most sellers only notice in the payout report. Discount Stack Guard is an offline HTML tool: stack sale markdown, product code, order code and fixed amount off against product cost, shipping absorbed, packaging, payment fees, affiliate commission and returns reserve, and get a SAFE / THIN / LOSS verdict, hard floor price, max extra discount, and how many extra orders the promo must generate to match full-price profit. No install, no subscription.",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/6eFzP"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/65b54b5c6f"
+   }
+  ]
  }
 ]
