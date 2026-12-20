@@ -1086,5 +1086,22 @@
     "url": "https://ko-fi.com/s/6811ed8e03"
    }
   ]
+ },
+ {
+  "slug": "gift-card-liability-guard",
+  "name": "Gift Card Liability Guard — Know Exactly What Your Shop Still Owes (Offline Tool)",
+  "price_usd": 12,
+  "pain_point": "Cafés, salons, spas, boutiques and studios sell gift cards in December and mistake the cash for profit, then get ambushed by January redemptions and cannot state their outstanding gift-card liability at month-end. This offline HTML ledger tracks paid/bonus/store-credit/donated cards separately, flags dormant balances untouched 90+ days, shows monthly issued-vs-redeemed movement, and reconciles the ledger against the POS total and the books liability balance with the exact variance. CSV import/export, printable month-end sheet, sample data and tutorial included; data stays in the browser.",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/VzlX3"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/229ad38238"
+   }
+  ]
  }
 ]
