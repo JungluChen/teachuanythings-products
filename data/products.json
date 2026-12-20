@@ -1345,5 +1345,22 @@
     "url": "https://ko-fi.com/s/146f2c216c"
    }
   ]
+ },
+ {
+  "slug": "groom-quote-guard",
+  "name": "Groom Quote Guard — Price the Coat, Not Just the Dog (Offline Tool)",
+  "price_usd": 12,
+  "pain_point": "Dog groomers pricing by weight undercharge curly, doodle, overdue and matted coats: a 52 lb doodle can take 185 minutes where a 52 lb Lab takes 120, so a guessed $110 quote quietly pays about $32 an hour. This US$12 one-time offline HTML tool estimates real table time from size, service, coat type, coat condition and handling, then gives a floor price at your target hourly pay, a suggested quote (a range until check-in when the coat is uncertain), a deposit, the maintenance rebook price, a starting-at menu by size and coat, and a copy-ready owner message explaining the price by coat, not weight. Add-ons carry price and minutes; quotes save to a log with CSV export. Honest limits: time estimates are starting points to override with your own timings, confirm coat condition at check-in, and shave down rather than de-mat when brushing out would hurt the dog. Not booking software and not veterinary, tax or legal advice.",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/wb6Sh"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/2234bd7cb4"
+   }
+  ]
  }
 ]
