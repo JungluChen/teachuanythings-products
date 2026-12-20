@@ -960,5 +960,22 @@
     "url": "https://ko-fi.com/s/27c9219c66"
    }
   ]
+ },
+ {
+  "slug": "expiry-rescue-fefo-forecaster",
+  "name": "Expiry Rescue — FEFO Waste Forecaster for Small Shops & Cafés (Offline Tool)",
+  "price_usd": 12,
+  "pain_point": "小店、咖啡店與烘焙坊只看得到到期日清單，看不到哪一批貨會在到期日還剩多少賣不掉；新貨壓在舊貨前面，過期浪費默默吃掉利潤。",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/4W7EF"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/db09162334"
+   }
+  ]
  }
 ]
