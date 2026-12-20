@@ -1328,5 +1328,22 @@
     "url": "https://ko-fi.com/s/8ef6dacecc"
    }
   ]
+ },
+ {
+  "slug": "ap-statistics-drill",
+  "name": "AP® Statistics Drill — 100 Original Questions for the New 2026–27 Exam, Offline",
+  "price_usd": 15,
+  "pain_point": "AP Statistics was redesigned for 2026–27: 9 units became 5, Section I is now 42 four-option questions in 90 minutes, and geometric distribution, chi-square goodness-of-fit and inference for regression slopes were removed — so old practice sets drill topics that will not be tested. Established banks charge far more (UWorld from US$39/subject, Fiveable US$79/year, Albert US$79/subject). This US$15 one-time offline HTML ZIP has 100 original questions (20 per new unit), instant grading with worked explanations, a 42-question/90-minute timed mock matching the new Section I, a wrong-question notebook, progress stats, a concept quick card covering the changes, and a free 20-question trial file. Honest limits: multiple-choice only, Section II free-response is not graded; all questions original, no official questions; AP® is a College Board trademark, not affiliated or endorsed.",
+  "type": "exam-question-bank",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/cHl0D"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/146f2c216c"
+   }
+  ]
  }
 ]
