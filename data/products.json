@@ -1434,5 +1434,22 @@
         "url": "https://ko-fi.com/s/701dac63c8"
       }
     ]
+  },
+  {
+    "slug": "ib-physics-drill",
+    "name": "IB Physics Drill — 100 Original Questions, Themes A–E, Offline",
+    "price_usd": 15,
+    "pain_point": "IB Physics is broad and the big platforms price like it (Revision Village single-course Gold US$249). This focused offline drill gives 100 original multiple-choice questions, 20 per theme A–E, with instant grading, worked explanations, a 30-question timed mock and a wrong-question notebook — buy once, no subscription. Honest limits: multiple-choice only, no official IB questions, no IA writing/editing.",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/4H5Bc"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/b3e5e59958"
+      }
+    ]
   }
 ]
