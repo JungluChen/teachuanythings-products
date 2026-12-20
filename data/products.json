@@ -1417,5 +1417,22 @@
         "url": "https://ko-fi.com/s/78440ef0db"
       }
     ]
+  },
+  {
+    "slug": "tattoo-session-gate-ledger-notion",
+    "name": "Tattoo Session Gate Ledger — Notion Blueprint for Tattoo Artists",
+    "price_usd": 15,
+    "pain_point": "Solo tattoo artists run bookings from DMs: the deposit is 'sent' but not cleared, the design is 'basically approved', the consent form is somewhere, and the client changed the size last Tuesday. This single-purpose Notion blueprint + CSV seed data puts one gate on every booking — READY only when deposit cleared, final design version approved, consent on file, size/placement locked and quote recorded; otherwise HOLD with the missing facts named on the row. Revision rounds, balance due, reschedule/no-show record, and a healed-photo + touch-up window queue included. Honest limits: build blueprint, not a one-click duplicate; record-keeping only, not legal or medical advice.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/VdWXC"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/701dac63c8"
+      }
+    ]
   }
 ]
