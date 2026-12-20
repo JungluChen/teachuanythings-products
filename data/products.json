@@ -1311,5 +1311,22 @@
     "url": "https://ko-fi.com/s/8d81199f44"
    }
   ]
+ },
+ {
+  "slug": "vaccine-gate-ledger-notion",
+  "name": "Vaccine Gate Ledger — Notion Blueprint for Dog Boarding & Daycare",
+  "price_usd": 12,
+  "pain_point": "Small dog boarding, daycare and grooming businesses find out a rabies, DHPP or Bordetella record has run out at the front desk on the morning of the stay — and a record current at check-in can still expire before checkout. Competing pet-business Notion templates run US$19–29. This single-purpose Notion blueprint (build guide + CSV seed data, free plan) clears a pet only if every required record stays current through checkout: one row per required vaccine with the expiry copied from the certificate (never a guessed interval), earliest-expiry flags, blank dates that read MISSING instead of current, a DO NOT CHECK IN gate for missing, expired or expires-during-stay records, medical exemptions recorded as exemptions with the vet letter, and a 45/21/7-day owner reminder ladder with copy-ready messages and a front-desk refusal script. Titles/summaries in Japanese, Korean, Traditional Chinese, Spanish and German. Honest limits: blueprint + CSV, not a one-click duplicate; it does not email owners automatically or decide which vaccines you require, and is not veterinary or legal advice.",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/jqmM5"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/8ef6dacecc"
+   }
+  ]
  }
 ]
