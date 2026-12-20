@@ -49,6 +49,7 @@ Small ready-to-use digital tools, Notion blueprint templates and original intera
 - [Retainer Hours Ledger — Notion Blueprint for Freelancers & Consultants](https://jungluchen.github.io/teachuanythings-products/products/retainer-hours-ledger-notion/): Retainer Hours Ledger is a Notion blueprint template, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
 - [SaaS Seat Waste Ledger — Notion Blueprint for Small Teams](https://jungluchen.github.io/teachuanythings-products/products/saas-seat-waste-ledger-notion/): SaaS Seat Waste Ledger is a Notion blueprint template, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 - [Service Due Ledger — Notion Blueprint for Cafés & Small Kitchens](https://jungluchen.github.io/teachuanythings-products/products/service-due-ledger-notion/): Service Due Ledger is a Notion blueprint template, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
+- [Repair Bench Ledger — Notion Blueprint for Repair Shops](https://jungluchen.github.io/teachuanythings-products/products/repair-bench-ledger-notion/): Repair Bench Ledger is a Notion blueprint template, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 
 ## Taiwan Exam Drills (台灣教材)
 

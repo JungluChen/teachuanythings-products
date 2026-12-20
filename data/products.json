@@ -1103,5 +1103,22 @@
     "url": "https://ko-fi.com/s/229ad38238"
    }
   ]
+ },
+ {
+  "slug": "repair-bench-ledger-notion",
+  "name": "Repair Bench Ledger — Notion Blueprint for Repair Shops",
+  "price_usd": 9,
+  "pain_point": "Bike, phone, appliance, instrument and electronics repair benches track jobs on sticky notes: finished items sit on the shelf unpaid, parts run late without telling the customer, and approval requests go unanswered. This Notion blueprint (Customers / Repair Jobs / Parts Orders) flags READY — CALL TODAY, APPROVAL WAITING, ETA MISSED and PROMISE MISSED every morning, tracks deposits, balances due and parts margin, calculates warranty end from pickup, and includes intake discipline fields (fault in the customer's words, accessories left, condition at intake), copy-ready customer messages, CSV seed data and a worked example. Honest note: build blueprint + CSV, not a one-click duplicate link.",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/fyqWA"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/556fcc5f9a"
+   }
+  ]
  }
 ]
