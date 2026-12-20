@@ -139,6 +139,11 @@ footer a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 details{background:#fff;border:1px solid #ddd;border-radius:4px;padding:14px 18px;margin:10px 0;transition:border-color .2s}
 details:hover{border-color:#111}
 details summary{font-weight:700;cursor:pointer}details p{color:#444;margin:8px 0 2px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin:18px 0 8px}
+.gallery figure{margin:0;border:1px solid #ddd;border-radius:4px;overflow:hidden;background:#fff;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;animation:rise .55s ease both}
+.gallery figure:hover{transform:translateY(-4px);border-color:#111;box-shadow:6px 6px 0 #111}
+.gallery img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.gallery figcaption{padding:9px 13px;font-size:.83rem;color:#555;border-top:1px solid #eee}
 @media(max-width:820px){.p-hero{grid-template-columns:1fr}.search{margin-left:0;width:100%}.grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}.hero{padding:44px 0 38px}}
 .grid .card:nth-child(1){animation-delay:0.04s}
 .grid .card:nth-child(2){animation-delay:0.08s}
@@ -180,6 +185,15 @@ def page(p):
     buy = "".join(f'<a href="{esc(l["url"])}" rel="noopener" class="{"alt" if i else ""}">{"購買於" if zh else "Buy on"} {esc(l["platform"])}</a>'
                   for i, l in enumerate(p["links"]))
     faq_html = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faqs(p))
+    shot_dir = ROOT / "assets" / "screenshots" / p["slug"]
+    shot_files = sorted(shot_dir.glob("*.jpg")) if shot_dir.is_dir() else []
+    def cap(f):
+        if f.name.startswith("n8n-"): return "n8n workflow diagram 流程圖 — " + f.stem[4:].replace("-", " ")
+        return ("介面截圖" if zh else "Screenshot") + " — " + f.stem.replace("-", " ")
+    gallery = ""
+    if shot_files:
+        figs = "".join(f'<figure><a href="../../assets/screenshots/{p["slug"]}/{f.name}"><img loading="lazy" src="../../assets/screenshots/{p["slug"]}/{f.name}" alt="{esc(s)} {esc(cap(f))}"></a><figcaption>{esc(cap(f))}</figcaption></figure>' for f in shot_files)
+        gallery = f'<h2>{"截圖與流程圖" if zh else "Screenshots"}</h2><div class="gallery">{figs}</div>' 
     pain = esc(p.get("pain_point") or "")
     disclaimer = ('<p class="note">非官方教材：題目為依公開考綱撰寫的原創模擬，與考試主辦單位無關。</p>' if zh and cat.endswith("exam")
                   else '<p class="note">Unofficial practice material: original questions, not affiliated with or endorsed by any exam body.</p>' if cat == "global-exam" else "")
@@ -206,6 +220,7 @@ def page(p):
 <p class="buy">{buy}</p>
 <p style="color:#5c5c74;font-size:.9rem">{'電子檔案即時交付，附教學。' if zh else 'Instant digital download, tutorial included. One-time payment, no subscription.'}</p>
 </div></div>
+{gallery}
 <h2>{'常見問題' if zh else 'FAQ'}</h2>{faq_html}
 </main>{footer()}</body></html>"""
 
