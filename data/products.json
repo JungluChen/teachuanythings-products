@@ -1239,5 +1239,22 @@
     "url": "https://ko-fi.com/s/f5c6783e09"
    }
   ]
+ },
+ {
+  "slug": "landed-cost-allocator",
+  "name": "Landed Cost Allocator — Split One Shipment Across Every SKU (Offline Tool)",
+  "price_usd": 17,
+  "pain_point": "Small importers receive one shipment with several SKUs and one freight bill, then split it by goods value or evenly — so the cheap bulky SKU looks profitable and the expensive compact one looks like a loser, and prices get set on fiction. Competing landed-cost workbooks run US$29–49 and are heavy multi-tab spreadsheets. This single offline tool allocates freight by volume/weight/value/units and other fees separately, applies per-SKU duty from rates you enter, reconciles to the cent, and shows landed cost per unit, margin at your current price, the price for your target margin, plus a +10/+25-point tariff stress test. Honest limits: duty rates are user-entered (no HTS lookup), it is a planning tool not customs advice, and margin is before platform fees, returns and ads.",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/uinKa"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/d6d462a592"
+   }
+  ]
  }
 ]
