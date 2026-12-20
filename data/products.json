@@ -1451,5 +1451,22 @@
         "url": "https://ko-fi.com/s/b3e5e59958"
       }
     ]
+  },
+  {
+    "slug": "overtime-or-hire-crossover",
+    "name": "Overtime or Hire? Crossover Calculator — Know the Weekly Hours Where Hiring Wins",
+    "price_usd": 10,
+    "pain_point": "Overtime is expensive per hour and cheap in total; a hire is cheap per hour and expensive in total. Compare hourly rates and you hire at 12 genuine overtime hours a week — or run 30+ overtime hours a week for years, financing a job you have not posted. This offline calculator finds your crossover: the weekly overtime hours above which hiring wins, including payroll burden, benefits, recruiting, the training ramp, and the part-time middle option, with a scenario table and CSV export. Planning estimate only, not payroll or legal advice.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/nt1k8"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/1429cea1f1"
+      }
+    ]
   }
 ]
