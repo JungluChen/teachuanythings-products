@@ -1,1404 +1,1421 @@
 [
- {
-  "slug": "ai-implementation-os",
-  "name": "AI Implementation OS — Skills, Notion System & Prompt Library for AI Consultants",
-  "price_usd": 49,
-  "pain_point": "AI 顧問的工作散落在各種文件與試算表，每接一個客戶就要重寫一次 prompt，沒有一套可重複使用的作業系統。",
-  "type": "",
-  "links": [
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/ai-implementation-os"
-   }
-  ]
- },
- {
-  "slug": "late-invoice-chase-kit",
-  "name": "Get Paid Without the Awkwardness — Late Invoice Chase Kit for Freelancers",
-  "price_usd": 13,
-  "pain_point": "自由工作者被拖欠款又不好意思催、忘記跟進，Net-30 拖成 Net-90。",
-  "type": "",
-  "links": [
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/myvltw"
-   }
-  ]
- },
- {
-  "slug": "tax-set-aside-calculator",
-  "name": "Tax Set-Aside Calculator — Know What to Move From Every 1099 Payment",
-  "price_usd": 9,
-  "pain_point": "美國自由工作者 1099 收入沒預扣稅，不知道每筆要留多少，季繳期限一到被帳單突襲。",
-  "type": "",
-  "links": [
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/tax-set-aside-calculator"
-   }
-  ]
- },
- {
-  "slug": "shopify-csv-preflight-fix",
-  "name": "Shopify CSV Preflight Fix",
-  "price_usd": 12,
-  "pain_point": "Shopify 賣家 CSV 匯入時重複 handle 造成商品合併/覆蓋，匯入前沒檢查工具。",
-  "type": "",
-  "links": [
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/lauufo"
-   },
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/ab6AE"
-   }
-  ]
- },
- {
-  "slug": "freelance-rate-floor",
-  "name": "Freelance Rate Floor Calculator — Know the Lowest Rate You Can Afford to Charge",
-  "price_usd": 12,
-  "pain_point": "自由工作者用舊薪資÷工時定價，漏算稅、保險、軟體與不可計費時間，長期低報。",
-  "type": "",
-  "links": [
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/zjsupo"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/freelance-rate-floor-calculator"
-   },
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/y4glD"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/19668ee791"
-   }
-  ]
- },
- {
-  "slug": "multilingual-creator-pipeline-notion",
-  "name": "Multilingual Creator Pipeline — Notion Template Kit",
-  "price_usd": 13,
-  "pain_point": "多語系創作者內容改版到多平台×多語言，版本散落漏發重複發。",
-  "type": "",
-  "links": [
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/wdzcyf"
-   },
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/HJ7xU"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/63e829d538"
-   }
-  ]
- },
- {
-  "slug": "polyglot-study-os-notion",
-  "name": "Polyglot Study OS — Notion Template Kit",
-  "price_usd": 11,
-  "pain_point": "同時學多語言，單字/紀錄/考試倒數散落多個 app。",
-  "type": "",
-  "links": [
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/polyglot-study-os-notion"
-   },
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/GE0UJ"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/239cf89d56"
-   }
-  ]
- },
- {
-  "slug": "scope-creep-defense-calculator",
-  "name": "Scope Creep Defense Calculator",
-  "price_usd": 13,
-  "pain_point": "客戶不斷加需求免費改稿，免費工時吃掉利潤。",
-  "type": "",
-  "links": [
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/zhzep"
-   },
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/UXesQ"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/bb995fea1e"
-   }
-  ]
- },
- {
-  "slug": "scope-creep-guard",
-  "name": "Scope Creep Guard — Price the Extra Before You Start Working for Free",
-  "price_usd": 10,
-  "pain_point": "Fixed-fee freelancers absorb 'one more thing' requests for free; small extras compound into a large effective pay cut and they lack a calm written way to price them.",
-  "type": "",
-  "links": [
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/wscaoj"
-   },
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/akjEr"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/1a0b5cac7c"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/scope-creep-guard"
-   }
-  ]
- },
- {
-  "slug": "brand-deal-pricer",
-  "name": "Brand Deal Pricer — Price the Video, the Usage Rights, and the Exclusivity",
-  "price_usd": 12,
-  "pain_point": "Creators quote one blended number for brand deals and give away paid-ad usage, whitelisting and category exclusivity for free — often the most valuable part of the deal.",
-  "type": "",
-  "links": [
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/psiszl"
-   },
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/ylh2m"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/3c57c321c8"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/brand-deal-pricer"
-   }
-  ]
- },
- {
-  "slug": "etsy-true-profit-pricer",
-  "name": "Etsy True Profit Pricer — Know What You Keep Before You List",
-  "price_usd": 9,
-  "pain_point": "Etsy sellers price by gut; four fees on different bases plus Offsite Ads 12-15% silently erase profit after materials, postage and their own time.",
-  "type": "",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/LqSmW"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/3fce6be2d1"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/etsy-true-profit-pricer"
-   }
-  ]
- },
- {
-  "slug": "airbnb-reprice-calculator",
-  "name": "Airbnb Reprice Calculator — Keep Your Old Payout After the 15.5% Fee",
-  "price_usd": 12,
-  "pain_point": "Airbnb's 2026 single 15.5% host-only fee comes out of the payout and the cleaning fee; hosts who kept old split-fee prices took a silent pay cut and cleaning fees now lose money per turnover.",
-  "type": "",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/wkLJD"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/ed88199eaf"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/airbnb-reprice-calculator"
-   }
-  ]
- },
- {
-  "slug": "cleaning-quote-pricer",
-  "name": "Cleaning Quote Pricer — Price the Job From Your Real Costs",
-  "price_usd": 12,
-  "pain_point": "Solo cleaners and small residential teams quote by guess and forget payroll burden, drive time, vehicle, supplies and overhead, so busy weeks still lose money.",
-  "type": "",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/tGVIF"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/f992b1490c"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/cleaning-quote-pricer"
-   }
-  ]
- },
- {
-  "slug": "menu-food-cost-pricer",
-  "name": "Menu Food Cost Pricer — Know What Every Plate Really Costs",
-  "price_usd": 12,
-  "pain_point": "Small restaurants/cafés price by feel; yield, packaging, tax-inclusive prices, labour and 30% delivery commission silently erase margin.",
-  "type": "",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/4BJnY"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/f475c63be4"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/menu-food-cost-pricer"
-   }
-  ]
- },
- {
-  "slug": "review-reply-writer",
-  "name": "Review Reply Writer — Answer Any Google Review Calmly, in One Minute",
-  "price_usd": 9,
-  "pain_point": "Local business owners reply to bad Google reviews in anger or leave them for weeks; the reply is read by every future customer deciding whether to call.",
-  "type": "",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/ZQd6V"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/eab7b109f6"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/review-reply-writer"
-   }
-  ]
- },
- {
-  "slug": "quote-follow-up-writer",
-  "name": "Quote Follow-Up Writer — Turn Quote Silence Into Answers",
-  "price_usd": 12,
-  "pain_point": "Trades, home-service owners and freelancers send a quote and hear silence; they chase awkwardly once or give up, losing jobs that were only un-followed-up.",
-  "type": "",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/WeoxC"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/11291f0067"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/quote-follow-up-writer"
-   }
-  ]
- },
- {
-  "slug": "lesson-package-ledger-notion",
-  "name": "Lesson Package Ledger — Notion Blueprint for Private Tutors",
-  "price_usd": 12,
-  "pain_point": "Private tutors selling prepaid lesson packages lose count of lessons remaining, package expiries, no-shows and unpaid balances.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/GyD7C"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/6d9264f4a3"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/lesson-package-ledger-notion-blueprint-for-private-tutors"
-   }
-  ]
- },
- {
-  "slug": "osh-level-b-exam-drill",
-  "name": "乙級職業安全衛生管理員｜原創情境模擬題庫（離線互動版）",
-  "price_usd": 9,
-  "pain_point": "考生背官方免費題庫答案，情境與計算數字一換就卡住；需要原創情境判斷+計算特訓與白話詳解。",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/1D5zu"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/5a46720608"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/osh-level-b-exam-drill"
-   },
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/spespo"
-   }
-  ]
- },
- {
-  "slug": "rate-raise-planner",
-  "name": "Rate Raise Planner — Raise Prices Without Losing the Math",
-  "price_usd": 12,
-  "pain_point": "Recurring-service owners and freelancers have not raised prices in years because they fear every client will leave; costs rose while prices stayed stuck.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/lbr2B"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/6d8623288f"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/rate-raise-planner"
-   }
-  ]
- },
- {
-  "slug": "grant-deadline-ledger-notion",
-  "name": "Grant Deadline Ledger — Notion Blueprint for Small Nonprofits",
-  "price_usd": 12,
-  "pain_point": "Small nonprofits miss LOI/report/renewal dates scattered across email and portals; one or two people carry every grant date.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/IQDGx"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/af4126a9f6"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/grant-deadline-ledger"
-   }
-  ]
- },
- {
-  "slug": "digital-sat-math-drill",
-  "name": "Digital SAT Math Drill — 87 Original Questions, Timed Mock & Wrong-Question Notebook",
-  "price_usd": 15,
-  "pain_point": "Digital SAT math prep is rented by the month ($99/30 days UWorld, $49/month Magoosh) and expires; students want a finishable offline set with explanations and a wrong-question notebook.",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/542co"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/98ab423d2f"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/digital-sat-math-drill"
-   }
-  ]
- },
- {
-  "slug": "no-show-shield",
-  "name": "No-Show Shield — Price the Deposit, Write the Policy, Fill the Empty Slot",
-  "price_usd": 12,
-  "pain_point": "Appointment businesses lose thousands a year to no-shows and late cancels, but guess at deposit size and dread enforcing a policy they never wrote down.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/Ux9HQ"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/b71e6bd84e"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/no-show-shield"
-   }
-  ]
- },
- {
-  "slug": "podcast-guest-pipeline-notion",
-  "name": "Podcast Guest Pipeline — Notion Blueprint for Interview Shows",
-  "price_usd": 12,
-  "pain_point": "Interview podcasters run out of confirmed guests: outreach starts too late, invites never get followed up, good guests go cold, and recorded episodes sit unpublished for months.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/15MpR"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/8c52f9d7b2"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/podcast-guest-pipeline"
-   }
-  ]
- },
- {
-  "slug": "post-office-exam-drill",
-  "name": "郵局招考內勤互動題庫 — 櫃台業務／郵務處理原創模擬 180 題",
-  "price_usd": 11,
-  "pain_point": "郵局內勤考生紙本對答案慢、錯題無法系統複習；116年甄試規劃正取1,908名，備考窗口進行中。",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/Egapf"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/670edcdb91"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/post-office-exam-drill"
-   },
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/sbomqd"
-   }
-  ]
- },
- {
-  "slug": "custom-cake-quote-pricer",
-  "name": "Custom Cake Quote Pricer — Price the Cake, Not Just the Ingredients",
-  "price_usd": 12,
-  "pain_point": "Home bakers price custom cakes from grocery-store tags / ingredients x3, forgetting hours, supplies and overhead, paying themselves ~$6.70/hr.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/m9dPn"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/84f3abd899"
-   }
-  ]
- },
- {
-  "slug": "small-landlord-ledger-notion",
-  "name": "Small Landlord Ledger — Notion Blueprint for 1–10 Units",
-  "price_usd": 12,
-  "pain_point": "Small landlords (1-10 units) run rent, repairs and lease dates from text threads, a late spreadsheet and memory; overdue rent, forgotten repairs and missed renewals cost money.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/fz0GU"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/23ec017c3f"
-   }
-  ]
- },
- {
-  "slug": "ap-physics-1-drill",
-  "name": "Guide to AP® Physics 1 — 96 Original Questions, Timed Mock & Wrong-Question Notebook",
-  "price_usd": 15,
-  "pain_point": "AP Physics 1 question banks are rented by access period (UWorld from $39/30 days, Albert $79/subject, Fiveable $79/year) and can expire before the May exam; students want a finishable offline set they own, with explanations and a wrong-question notebook.",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/7pLlx"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/6063e2007a"
-   }
-  ]
- },
- {
-  "slug": "craft-fair-booth-check",
-  "name": "Craft Fair Booth Check — Is This Booth Fee Worth Paying?",
-  "price_usd": 9,
-  "pain_point": "Makers must pay craft fair / market booth fees before knowing footfall, and usually count only the fee — forgetting travel, card fees, materials and their own time — so busy markets still lose money.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/hLiAQ"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/71104d71f3"
-   }
-  ]
- },
- {
-  "slug": "wedding-vendor-deposit-ledger-notion",
-  "name": "Wedding Vendor Deposit Ledger — Notion Blueprint for Deposits, Balances & Due Dates",
-  "price_usd": 9,
-  "pain_point": "Couples/planners lose track of vendor deposits, final balances and due dates across email threads and screenshots; a missed balance can breach the contract.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/rIWL1"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/6a57a7b7ef"
-   }
-  ]
- },
- {
-  "slug": "admin-police-exam-drill",
-  "name": "四等行政警察｜刑法・警察法規・犯罪學原創情境模擬題庫（離線互動版）",
-  "price_usd": 11,
-  "pain_point": "四等行政警察考生背法條但情境一換就卡住：警察法規八部法律選擇題考得細、刑法重要件操作、犯罪學重理論應用，需要原創情境判斷特訓與白話詳解。",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/FGxuH"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/42b40e145f"
-   },
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/hfiseu"
-   }
-  ]
- },
- {
-  "slug": "stockout-shield-reorder-calculator",
-  "name": "Stockout Shield — Reorder Point Calculator for Small Shops",
-  "price_usd": 10,
-  "pain_point": "Small shops discover stockouts when a customer asks; supplier lead times turn that into lost sales, while over-ordering ties cash up for hundreds of days.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/xn91z"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/065dee1ee0"
-   }
-  ]
- },
- {
-  "slug": "pet-sitter-booking-ledger-notion",
-  "name": "Pet Sitter Booking Ledger — Notion Blueprint for Solo Pet Sitters & Dog Walkers",
-  "price_usd": 12,
-  "pain_point": "Solo pet sitters/dog walkers run bookings from text threads: feeding amounts, keys, deposits and visit proof scattered; holiday weeks overbook; completed bookings go unpaid.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/bOjfT"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/da1b519774"
-   }
-  ]
- },
- {
-  "slug": "ap-calculus-ab-bc-drill",
-  "name": "Guide to AP® Calculus AB & BC — 100 Original Questions, Timed Mock & Wrong-Question Notebook",
-  "price_usd": 15,
-  "pain_point": "AP Calculus students run out of free official MCQ practice; subscription banks (UWorld $99/30d, Albert $79/subject) expire, sometimes before the May exam.",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/p9aA1"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/84f3051791"
-   }
-  ]
- },
- {
-  "slug": "load-verdict-owner-operator",
-  "name": "Load Verdict — Owner-Operator Load Checker: Take It, Counter, or Walk Away",
-  "price_usd": 12,
-  "pain_point": "Owner-operators judge loads by the loaded-mile rate and ignore deadhead to pickup and after delivery, so a $2.50/mi load can pay ~$48 for the day after real costs.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/Coc1V"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/9a7faa5b0b"
-   }
-  ]
- },
- {
-  "slug": "brand-deal-terms-ledger-notion",
-  "name": "Brand Deal Terms Ledger — Notion Blueprint for Creators",
-  "price_usd": 12,
-  "pain_point": "Creators track brand deals until posting, then lose the terms: payment-due dates pass unchased, usage licences expire while ads still run, and exclusivity end dates are forgotten — so renewals go unquoted and competitor deals get wrongly declined or accidentally breached.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/i1LuH"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/0c7d653d6c"
-   }
-  ]
- },
- {
-  "slug": "teacher-education-professional-exam-drill",
-  "name": "教甄教育專業科目｜原創情境模擬題庫（離線互動版）",
-  "price_usd": 11,
-  "pain_point": "教甄考生背教育理論，情境一換就卡住；歷屆題庫書無即時批改與錯題本。",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/MbCcy"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/8cbf1bf8bc"
-   }
-  ]
- },
- {
-  "slug": "wholesale-order-guard",
-  "name": "Wholesale Order Guard — Judge the Stockist Order Before You Fund It",
-  "price_usd": 9,
-  "pain_point": "Small brands fund production now and wait Net 30-60 for payment; allowances, returns, freight and carry cost turn a 'big order' into a cash trap.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/h8ZVa"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/b79baff9a5"
-   }
-  ]
- },
- {
-  "slug": "subcontractor-coi-ledger-notion",
-  "name": "Subcontractor COI & License Ledger — Notion Blueprint for Contractors",
-  "price_usd": 12,
-  "pain_point": "Small contractors/property managers lose track of subcontractor insurance certificate (GL/auto/workers comp/umbrella) and license expiries buried in PDFs/inboxes; lapses surface at claim/audit time.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/mJI1G"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/a1190b3dd6"
-   }
-  ]
- },
- {
-  "slug": "ib-math-aa-drill",
-  "name": "IB Math AA (HL & SL) — 75 Original Questions, Timed Mock & Wrong-Question Notebook",
-  "price_usd": 15,
-  "pain_point": "IB Math AA HL hardest topics (proof/induction, complex numbers, DEs, Bayes, 3D vectors) need fast trap-spotting drill; main banks are expensive subscriptions ($249/course Revision Village).",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/arUqe"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/d47a3a2688"
-   }
-  ]
- },
- {
-  "slug": "ad-breakeven-guard",
-  "name": "Ad Break-Even Guard — Know the ROAS Below Which Every Ad Order Loses Money",
-  "price_usd": 12,
-  "pain_point": "Shopify/ecom sellers judge ads by one store-wide break-even ROAS, hiding products that lose money on every ad-driven order; Ads Manager ROAS ignores COGS, shipping, discounts, fees, returns.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/FM4i9"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/875f72aec4"
-   }
-  ]
- },
- {
-  "slug": "renovation-change-order-ledger-notion",
-  "name": "Renovation Change-Order Ledger — Notion Blueprint for Change Orders, Draws & Contingency",
-  "price_usd": 11,
-  "pain_point": "Homeowners leak renovation budget through unpriced change orders and draws released before milestones are verified; contingency burn invisible until too late.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/2UGv8"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/186ee6e4ba"
-   }
-  ]
- },
- {
-  "slug": "fire-police-exam-drill",
-  "name": "四等消防警察｜原創情境模擬題庫（離線互動版）",
-  "price_usd": 11,
-  "pain_point": "四等消防警察考生背法規數字易混淆：防火管理人備查天數、檢修申報頻率與罰鍰、各災害主管機關、公共危險物品六類；歷屆題庫書無即時批改與錯題本。",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/HgSVx"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/ac626aabd1"
-   }
-  ]
- },
- {
-  "slug": "booth-rent-verdict",
-  "name": "Booth Rent Verdict — Can Your Chair Cover the Rent?",
-  "price_usd": 12,
-  "pain_point": "Booth/suite renters sign rent without knowing clients/week to break even; weekly rent ×4 hides a month/year; rent vs commission crossover unknown.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/dOGno"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/2e32e58712"
-   }
-  ]
- },
- {
-  "slug": "gsat-physics-interactive",
-  "name": "116學測自然衝刺互動題庫・物理篇",
-  "price_usd": 10,
-  "price_twd": 299,
-  "pain_point": "116學測物理60題原創模擬，6單元，即時批改、計時模考、錯題本，離線使用。",
-  "type": "exam-question-bank",
-  "summary": "60 題・6 單元",
-  "links": [
-   {
-    "platform": "蝦皮",
-    "url": "https://shopee.tw/product/56512833/44723402374"
-   },
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/Z2ol6"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/180634918f"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/gsat-physics-interactive"
-   },
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/lqbldd"
-   }
-  ]
- },
- {
-  "slug": "fintech-cert-interactive",
-  "name": "金融科技力知識檢定互動題庫",
-  "price_usd": 12,
-  "price_twd": 349,
-  "pain_point": "金融科技力知識檢定80題原創模擬，8單元，即時批改、計時模考、錯題本，離線使用。",
-  "type": "exam-question-bank",
-  "summary": "80 題・8 單元",
-  "links": [
-   {
-    "platform": "蝦皮",
-    "url": "https://shopee.tw/product/56512833/52273387359"
-   },
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/BOegt"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/e31a2b955a"
-   },
-   {
-    "platform": "itch.io",
-    "url": "https://jungluchen.itch.io/fintech-cert-interactive"
-   },
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/fiboui"
-   }
-  ]
- },
- {
-  "slug": "open-house-follow-up-ledger-notion",
-  "name": "Open House Follow-Up Ledger — Notion Blueprint: 14-Day Cadence, Has-Agent Flag & Overdue List",
-  "price_usd": 12,
-  "pain_point": "Open-house sign-in sheets go cold: no next-touch date, no has-agent flag, no consent guardrail, so follow-up happens late or never.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/nahgg"
-   },
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/q758T"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/098cbd0bf4"
-   }
-  ]
- },
- {
-  "slug": "ap-biology-drill",
-  "name": "Guide to AP® Biology — 96 Original Questions, Timed Mock & Wrong-Question Notebook",
-  "price_usd": 15,
-  "pain_point": "AP Biology question banks are rented by access period and can expire before the May exam; students want a finishable offline set they own, with explanations and a wrong-question notebook.",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/jy3WM"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/a0845b29d7"
-   }
-  ]
- },
- {
-  "slug": "course-launch-break-even",
-  "name": "Course Launch Break-Even — How Many Students Before You Earn?",
-  "price_usd": 9,
-  "pain_point": "Course creators price by list price x hoped-for students, forgetting average discounts, refunds, platform/payment fees, affiliate cuts and support time; they launch without knowing break-even students, needed conversion, or when a monthly-fee platform beats a %-fee one.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/v6b2O"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/f5ca7e1d48"
-   }
-  ]
- },
- {
-  "slug": "retainer-hours-ledger-notion",
-  "name": "Retainer Hours Ledger — Notion Blueprint for Freelancers & Consultants",
-  "price_usd": 12,
-  "pain_point": "Fixed retainer fee, unlogged 20-minute requests, rollover never written down — overage gets absorbed from memory.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/nxolhw"
-   },
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/YtAf3"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/ac84c4940e"
-   }
-  ]
- },
- {
-  "slug": "civil-service-common-subjects-drill",
-  "name": "高普考共同科目｜法學知識與英文＋國文測驗 原創情境模擬題庫（離線互動版，72 題）",
-  "price_usd": 10,
-  "pain_point": "高普考共同科目橫跨憲法、法學緒論、英文與國文測驗，考生缺一份即時批改、錯題本與計時模考的原創練習；題庫書 NT$490–630 且無互動。",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/ldazxk"
-   },
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/wjv2P"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/27c9219c66"
-   }
-  ]
- },
- {
-  "slug": "expiry-rescue-fefo-forecaster",
-  "name": "Expiry Rescue — FEFO Waste Forecaster for Small Shops & Cafés (Offline Tool)",
-  "price_usd": 12,
-  "pain_point": "小店、咖啡店與烘焙坊只看得到到期日清單，看不到哪一批貨會在到期日還剩多少賣不掉；新貨壓在舊貨前面，過期浪費默默吃掉利潤。",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/4W7EF"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/db09162334"
-   }
-  ]
- },
- {
-  "slug": "saas-seat-waste-ledger-notion",
-  "name": "SaaS Seat Waste Ledger — Notion Blueprint for Small Teams",
-  "price_usd": 9,
-  "pain_point": "小團隊付費席位多於實際使用席位，舊工具與試用轉付費在續約日才被發現，年費方案還常需提前 14–45 天通知取消。",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/xKOSs"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/fbcdc06360"
-   }
-  ]
- },
- {
-  "slug": "ib-math-ai-drill",
-  "name": "IB Math AI (HL & SL) — 80 Original Questions, Timed Mock & Wrong-Question Notebook",
-  "price_usd": 15,
-  "pain_point": "IB Math AI 的財務數學、建模、統計（chi-square、t-test）與微積分需要可完成、附詳解與錯題本的原創練習；主場題庫 Revision Village 一科 US$249、Save My Exams 年費 £60–120。",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Gumroad",
-    "url": "https://jungluchan.gumroad.com/l/ucukgb"
-   },
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/eJx9l"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/d8a991abbd"
-   }
-  ]
- },
- {
-  "slug": "tip-pool-splitter",
-  "name": "Tip Pool Splitter — Split Tonight's Tips by Hours or Role Points, Exact to the Cent (Offline Tool)",
-  "price_usd": 9,
-  "pain_point": "Restaurant, cafe and bar teams argue at close because tip-pool splits by hours vs role points are done by hand and shares don't add up to the pool. This offline tool splits by points x hours, hours only, or evenly (optional FOH/BOH split first), exact to the cent, with a printable settlement sheet and payroll CSV.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/31mdO"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/8168464eb8"
-   }
-  ]
- },
- {
-  "slug": "service-due-ledger-notion",
-  "name": "Service Due Ledger — Notion Blueprint for Cafés & Small Kitchens",
-  "price_usd": 12,
-  "pain_point": "Cafés and small kitchens keep equipment service — espresso descale, water filter, fridge coils, dishwasher, extraction hood — in one person's memory, so preventive jobs slip until a Saturday breakdown. This Notion blueprint links Equipment, Service Tasks, Service Log and Vendors, calculates next due from last done + interval, flags OVERDUE / BOOK NOW, watches warranty expiry at 90 days, and logs breakdown cost and downtime against preventive spend.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/R3JWF"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/6f1b17225e"
-   }
-  ]
- },
- {
-  "slug": "securities-salesperson-exam-drill",
-  "name": "證券商業務員（初業）互動題庫 — 原創模擬 90 題｜即時批改・錯題本・計時模考・速查卡（離線 HTML）",
-  "price_usd": 11,
-  "pain_point": "證券商業務員（初業）考生背歷屆題答案，法規概念與計算數字一換就卡住；需要原創模擬題自我檢測：證券法規概念 30、證券交易實務 25、投資學概論 20、財務分析 15，單元練習即時批改附白話詳解、計時模考 50 題／60 分鐘、錯題本自動收錄、速查卡，離線 HTML 買斷不續訂，附 12 題免費試讀。非官方原創模擬，未抄錄歷屆試題。",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/OF2CP"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/6811ed8e03"
-   }
-  ]
- },
- {
-  "slug": "gift-card-liability-guard",
-  "name": "Gift Card Liability Guard — Know Exactly What Your Shop Still Owes (Offline Tool)",
-  "price_usd": 12,
-  "pain_point": "Cafés, salons, spas, boutiques and studios sell gift cards in December and mistake the cash for profit, then get ambushed by January redemptions and cannot state their outstanding gift-card liability at month-end. This offline HTML ledger tracks paid/bonus/store-credit/donated cards separately, flags dormant balances untouched 90+ days, shows monthly issued-vs-redeemed movement, and reconciles the ledger against the POS total and the books liability balance with the exact variance. CSV import/export, printable month-end sheet, sample data and tutorial included; data stays in the browser.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/VzlX3"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/229ad38238"
-   }
-  ]
- },
- {
-  "slug": "repair-bench-ledger-notion",
-  "name": "Repair Bench Ledger — Notion Blueprint for Repair Shops",
-  "price_usd": 9,
-  "pain_point": "Bike, phone, appliance, instrument and electronics repair benches track jobs on sticky notes: finished items sit on the shelf unpaid, parts run late without telling the customer, and approval requests go unanswered. This Notion blueprint (Customers / Repair Jobs / Parts Orders) flags READY — CALL TODAY, APPROVAL WAITING, ETA MISSED and PROMISE MISSED every morning, tracks deposits, balances due and parts margin, calculates warranty end from pickup, and includes intake discipline fields (fault in the customer's words, accessories left, condition at intake), copy-ready customer messages, CSV seed data and a worked example. Honest note: build blueprint + CSV, not a one-click duplicate link.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/fyqWA"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/556fcc5f9a"
-   }
-  ]
- },
- {
-  "slug": "ap-chemistry-drill",
-  "name": "AP® Chemistry Drill — 90 Original Questions, Offline",
-  "price_usd": 15,
-  "pain_point": "AP Chemistry students face 60 multiple-choice questions in 90 minutes across 9 units, but the big question banks are subscriptions that expire: UWorld AP Chemistry practice tests start at $39 and Albert is about $79 per subject (checked 2026-12-20). This is a finishable offline drill file you own: 90 original questions (10 per unit, all 9 units) with worked explanations, unit practice with instant grading, a 60-question / 90-minute timed mock, a wrong-question notebook, progress stats and a concept quick card, plus a free 18-question trial. Honest limits: multiple-choice only, no FRQ grading, all questions original and not official; pair with free official practice from AP Classroom, AP Central and Khan Academy.",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/08Wq3"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/3c3d83e28e"
-   }
-  ]
- },
- {
-  "slug": "free-shipping-threshold-guard",
-  "name": "Free Shipping Threshold Guard — Set the Number From Your Real Orders (Offline Tool)",
-  "price_usd": 9,
-  "pain_point": "Shopify, Etsy and WooCommerce sellers copy a round free-shipping threshold like $75 without checking their own orders: shoppers who already clear it get shipping free for nothing, and thresholds below break-even lose money on every stretched basket. This offline tool takes 50-200 real order subtotals, shows AOV/median/75th percentile, computes the break-even threshold, and judges candidate numbers by free riders, stretch-band shoppers, promo-code stacking, return-shipping reserve and net dollars per month vs today — including the honest answer when no threshold pays on stretch alone.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/gl6vf"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/afd8250dc3"
-   }
-  ]
- },
- {
-  "slug": "equipment-rental-return-ledger-notion",
-  "name": "Equipment Rental Return Ledger — Notion Blueprint for Small Rental Businesses",
-  "price_usd": 12,
-  "pain_point": "Small tool, AV and cleaning-equipment rental owners track who has what, due dates, deposits and damage in notebooks and chat threads, so late items go unchased, partial returns are forgotten, and deposit refunds are argued from memory. This Notion blueprint (5 linked databases, CSV seed data) shows what is out, what is overdue, what is only partly back, deposits held kept separate from revenue, and the exact refund due or extra owed on every return.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/QxMFE"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/910d0a76c9"
-   }
-  ]
- },
- {
-  "slug": "bookkeeper-exam-drill",
-  "name": "記帳士四科專業科目｜原創情境模擬題庫 90 題（離線互動版）",
-  "price_usd": 15,
-  "pain_point": "記帳士考生面對四科專業科目（會計學概要、稅務相關法規概要、記帳相關法規概要、租稅申報實務），補習課程動輒 NT$18,000–44,800、五科互動筆記約 NT$1,149；自修者需要一份做得完、逐題有白話詳解、能專刷錯題的精簡題庫。這份 90 題原創情境模擬（會計 30／稅務法規 20／記帳法規 20／租稅申報概念與計算 20）附即時批改、45 題計時模考、錯題本與速查卡，離線 HTML 買斷。誠實標示：非官方原創模擬、不含國文作文、不提供申論批改。",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/Fo5Vz"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/25918fc4e9"
-   }
-  ]
- },
- {
-  "slug": "chargeback-reply-builder",
-  "name": "Chargeback Reply Builder — Answer the Exact Dispute Reason Before the Deadline (Offline Tool)",
-  "price_usd": 12,
-  "pain_point": "A chargeback takes the money first and gives a seller days, not weeks, to answer. Sellers lose winnable cases by arguing the wrong point, attaching evidence the dispute reason does not care about, or replying late. This offline tool maps 6 dispute reasons to weighted evidence checklists with critical items flagged, scores what is attached, counts down to the deadline on the notice, shows fight-or-accept math with the break-even win chance, and generates a rebuttal letter plus a customer-withdrawal email from the seller's own facts.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/maMUy"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/f6a524f0af"
-   }
-  ]
- },
- {
-  "slug": "punch-list-closeout-ledger-notion",
-  "name": "Punch List Closeout Ledger — Notion Blueprint for Small Contractors & Remodelers",
-  "price_usd": 12,
-  "pain_point": "小承包商工程收尾的缺失項目散落在訊息串：沒負責人、沒照片、沒驗收狀態，尾款被卡住還引發爭議。",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/APODY"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/cf16d378e2"
-   }
-  ]
- },
- {
-  "slug": "ap-psychology-drill",
-  "name": "AP® Psychology Drill — 100 Original Questions, Offline",
-  "price_usd": 15,
-  "pain_point": "AP Psychology students face 75 scenario-based multiple-choice questions in 90 minutes across 5 units, but the big question banks are subscriptions that expire: UWorld AP question banks start at $39, Albert is about $79 per subject and Fiveable about $79/year (checked 2026-12-20). This is a finishable offline drill file you own: 100 original scenario-based questions (20 per unit, all 5 units, research methods woven through) with explanations that say why the tempting distractor fails, unit practice with instant grading, a 75-question / 90-minute timed mock, a wrong-question notebook, progress stats and a concept quick card, plus a free 20-question trial. Honest limits: multiple-choice only, no AAQ/EBQ free-response grading, all questions original and not official; pair with free official practice from AP Classroom, AP Central and Khan Academy.",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/681bF"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/f5c6783e09"
-   }
-  ]
- },
- {
-  "slug": "landed-cost-allocator",
-  "name": "Landed Cost Allocator — Split One Shipment Across Every SKU (Offline Tool)",
-  "price_usd": 17,
-  "pain_point": "Small importers receive one shipment with several SKUs and one freight bill, then split it by goods value or evenly — so the cheap bulky SKU looks profitable and the expensive compact one looks like a loser, and prices get set on fiction. Competing landed-cost workbooks run US$29–49 and are heavy multi-tab spreadsheets. This single offline tool allocates freight by volume/weight/value/units and other fees separately, applies per-SKU duty from rates you enter, reconciles to the cent, and shows landed cost per unit, margin at your current price, the price for your target margin, plus a +10/+25-point tariff stress test. Honest limits: duty rates are user-entered (no HTS lookup), it is a planning tool not customs advice, and margin is before platform fees, returns and ads.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/uinKa"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/d6d462a592"
-   }
-  ]
- },
- {
-  "slug": "client-close-ledger-notion",
-  "name": "Client Close Ledger — Notion Blueprint for Bookkeepers",
-  "price_usd": 15,
-  "pain_point": "Month-end close stalls waiting for client documents that arrive late, arrive wrong, or never arrive — while every client targets the same close day and one unanswered question blocks the lock. Competing bookkeeper close templates run US$24–39. This single-purpose Notion blueprint (build guide + CSV seed data, free plan) puts every client close on one board: staggered target close days, a day-1 request / day-5 chase / day-6+ escalation rhythm with a late track, wrong-file send-back flags, reconciliation differences that must hit zero, open questions as one list with amounts, and a DO NOT LOCK gate while documents are missing, questions unanswered or any rec is off. Copy-ready chase and delivery messages included; titles/summaries in Japanese, Korean, Traditional Chinese, Spanish and German. Honest limits: blueprint + CSV, not a one-click duplicate; it tracks the close process, does not connect to QuickBooks/Xero/banks, and is not accounting or tax advice.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/aSHGy"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/42d88fe095"
-   }
-  ]
- },
- {
-  "slug": "gsat-english-grammar-drill",
-  "name": "高中英文文法互動題庫｜學測克漏字・文意選填導向 原創模擬 90 題（離線互動版）",
-  "price_usd": 10,
-  "pain_point": "學測英文沒有獨立文法大題，文法卻同時決定綜合測驗（克漏字）、文意選填與中譯英的得分；紙本克漏字題本約 NT$250–351、文法講義 NT$330–800，做完對答案也看不出自己錯在哪個規則。這份 90 題原創單句克漏字（六大單元各 15 題：時態語態一致、關係與名詞子句、分詞構句倒裝強調、假設語氣、連接詞介系詞搭配、詞性與文意選填技巧）逐題繁中詳解，說明規則也說明干擾選項為何錯，附 30 題計時模考、錯題本、進度與速查卡，離線 HTML 買斷，附 18 題免費試讀。誠實標示：非官方原創模擬、非歷屆試題、不含作文與中譯英批改。",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/p1cQR"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/e71bdd4468"
-   },
-   {
-    "platform": "蝦皮",
-    "url": "https://shopee.tw/product/56512833/45923440002/"
-   }
-  ]
- },
- {
-  "slug": "wedding-package-profit-guard",
-  "name": "Wedding Package Profit Guard — Price the Invisible Hours Before You Quote (Offline Tool)",
-  "price_usd": 13,
-  "pain_point": "Wedding photographers price the coverage day and give away the invisible hours: culling and editing hundreds of images, admin, the engagement session, album design and travel, plus the second shooter and album wholesale. An 8-hour wedding is really about 31 hours of work, so a $2,800 quote can quietly pay $61 an hour and a 10% discount drops it to $52. This offline tool totals the real hours, true cost, floor price and a suggested price at your target margin after payment fees, checks any quote or discount against your effective hourly rate, and prices add-ons (extra hour including its editing, second shooter, engagement session, album) at the same margin. One HTML file, tutorial and three worked samples included; no spreadsheet, no subscription.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/kCpWG"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/8d81199f44"
-   }
-  ]
- },
- {
-  "slug": "vaccine-gate-ledger-notion",
-  "name": "Vaccine Gate Ledger — Notion Blueprint for Dog Boarding & Daycare",
-  "price_usd": 12,
-  "pain_point": "Small dog boarding, daycare and grooming businesses find out a rabies, DHPP or Bordetella record has run out at the front desk on the morning of the stay — and a record current at check-in can still expire before checkout. Competing pet-business Notion templates run US$19–29. This single-purpose Notion blueprint (build guide + CSV seed data, free plan) clears a pet only if every required record stays current through checkout: one row per required vaccine with the expiry copied from the certificate (never a guessed interval), earliest-expiry flags, blank dates that read MISSING instead of current, a DO NOT CHECK IN gate for missing, expired or expires-during-stay records, medical exemptions recorded as exemptions with the vet letter, and a 45/21/7-day owner reminder ladder with copy-ready messages and a front-desk refusal script. Titles/summaries in Japanese, Korean, Traditional Chinese, Spanish and German. Honest limits: blueprint + CSV, not a one-click duplicate; it does not email owners automatically or decide which vaccines you require, and is not veterinary or legal advice.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/jqmM5"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/8ef6dacecc"
-   }
-  ]
- },
- {
-  "slug": "ap-statistics-drill",
-  "name": "AP® Statistics Drill — 100 Original Questions for the New 2026–27 Exam, Offline",
-  "price_usd": 15,
-  "pain_point": "AP Statistics was redesigned for 2026–27: 9 units became 5, Section I is now 42 four-option questions in 90 minutes, and geometric distribution, chi-square goodness-of-fit and inference for regression slopes were removed — so old practice sets drill topics that will not be tested. Established banks charge far more (UWorld from US$39/subject, Fiveable US$79/year, Albert US$79/subject). This US$15 one-time offline HTML ZIP has 100 original questions (20 per new unit), instant grading with worked explanations, a 42-question/90-minute timed mock matching the new Section I, a wrong-question notebook, progress stats, a concept quick card covering the changes, and a free 20-question trial file. Honest limits: multiple-choice only, Section II free-response is not graded; all questions original, no official questions; AP® is a College Board trademark, not affiliated or endorsed.",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/cHl0D"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/146f2c216c"
-   }
-  ]
- },
- {
-  "slug": "groom-quote-guard",
-  "name": "Groom Quote Guard — Price the Coat, Not Just the Dog (Offline Tool)",
-  "price_usd": 12,
-  "pain_point": "Dog groomers pricing by weight undercharge curly, doodle, overdue and matted coats: a 52 lb doodle can take 185 minutes where a 52 lb Lab takes 120, so a guessed $110 quote quietly pays about $32 an hour. This US$12 one-time offline HTML tool estimates real table time from size, service, coat type, coat condition and handling, then gives a floor price at your target hourly pay, a suggested quote (a range until check-in when the coat is uncertain), a deposit, the maintenance rebook price, a starting-at menu by size and coat, and a copy-ready owner message explaining the price by coat, not weight. Add-ons carry price and minutes; quotes save to a log with CSV export. Honest limits: time estimates are starting points to override with your own timings, confirm coat condition at check-in, and shave down rather than de-mat when brushing out would hurt the dog. Not booking software and not veterinary, tax or legal advice.",
-  "type": "small-tool",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/wb6Sh"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/2234bd7cb4"
-   }
-  ]
- },
- {
-  "slug": "color-formula-ledger-notion",
-  "name": "Color Formula Ledger — Notion Blueprint for Hair Colorists",
-  "price_usd": 12,
-  "pain_point": "Solo colorists and booth renters keep color formulas on index cards or in memory, so '6N, 20 vol' cannot be repeated six weeks later and patch-test records per product line are scattered. This US$12 Notion build blueprint + CSV seed data records every visit's exact formula by zone (brand + line, gram weights, developer volume, ratio, processing minutes), a patch-test record where blank reads NO RECORD and declined/reaction reads STOP, an INCOMPLETE flag for formulas missing grams or a next-time adjustment, and a rebook queue from each client's own interval. Honest limits: blueprint + CSV, not a one-click duplicate; about 35 minutes to build once on the free Notion plan; record-keeping only, not medical or legal advice — follow product directions and local rules.",
-  "type": "notion-template",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/zK4Y7"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/8e1914a275"
-   }
-  ]
- },
- {
-  "slug": "gsat-math-a-drill",
-  "name": "學測數學A互動題庫｜原創模擬 90 題 九大單元（離線互動版）",
-  "price_usd": 10,
-  "pain_point": "116 學測數學A 2027-01-22 就考，紙本模擬題本（如戰勝數A 200 題 NT$399）對完答案只知道錯哪題、不知道錯在哪個觀念，練習 App 完整版 US$14.99。這份 90 題原創模擬（九大單元各 10 題：數與式、直線與圓、多項式、指數對數、數列級數、排列組合機率、數據分析、三角函數、向量矩陣空間）逐題繁中計算詳解，指出每個錯誤選項是怎麼算錯的，答案經程式逐題驗算；附 30 題計時模考、錯題本、進度與速查卡，離線 HTML 買斷，附 18 題免費試讀。前七單元為數A／數B共同範圍。誠實標示：非官方原創模擬、非歷屆試題、不含選填與混合題批改。",
-  "type": "exam-question-bank",
-  "links": [
-   {
-    "platform": "Payhip",
-    "url": "https://payhip.com/b/WTAw5"
-   },
-   {
-    "platform": "Ko-fi",
-    "url": "https://ko-fi.com/s/779581d65a"
-   },
-   {
-    "platform": "蝦皮",
-    "url": "https://shopee.tw/product/56512833/57073389300"
-   }
-  ]
- }
+  {
+    "slug": "ai-implementation-os",
+    "name": "AI Implementation OS — Skills, Notion System & Prompt Library for AI Consultants",
+    "price_usd": 49,
+    "pain_point": "AI 顧問的工作散落在各種文件與試算表，每接一個客戶就要重寫一次 prompt，沒有一套可重複使用的作業系統。",
+    "type": "",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/ai-implementation-os"
+      }
+    ]
+  },
+  {
+    "slug": "late-invoice-chase-kit",
+    "name": "Get Paid Without the Awkwardness — Late Invoice Chase Kit for Freelancers",
+    "price_usd": 13,
+    "pain_point": "自由工作者被拖欠款又不好意思催、忘記跟進，Net-30 拖成 Net-90。",
+    "type": "",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/myvltw"
+      }
+    ]
+  },
+  {
+    "slug": "tax-set-aside-calculator",
+    "name": "Tax Set-Aside Calculator — Know What to Move From Every 1099 Payment",
+    "price_usd": 9,
+    "pain_point": "美國自由工作者 1099 收入沒預扣稅，不知道每筆要留多少，季繳期限一到被帳單突襲。",
+    "type": "",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/tax-set-aside-calculator"
+      }
+    ]
+  },
+  {
+    "slug": "shopify-csv-preflight-fix",
+    "name": "Shopify CSV Preflight Fix",
+    "price_usd": 12,
+    "pain_point": "Shopify 賣家 CSV 匯入時重複 handle 造成商品合併/覆蓋，匯入前沒檢查工具。",
+    "type": "",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/lauufo"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/ab6AE"
+      }
+    ]
+  },
+  {
+    "slug": "freelance-rate-floor",
+    "name": "Freelance Rate Floor Calculator — Know the Lowest Rate You Can Afford to Charge",
+    "price_usd": 12,
+    "pain_point": "自由工作者用舊薪資÷工時定價，漏算稅、保險、軟體與不可計費時間，長期低報。",
+    "type": "",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/zjsupo"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/freelance-rate-floor-calculator"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/y4glD"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/19668ee791"
+      }
+    ]
+  },
+  {
+    "slug": "multilingual-creator-pipeline-notion",
+    "name": "Multilingual Creator Pipeline — Notion Template Kit",
+    "price_usd": 13,
+    "pain_point": "多語系創作者內容改版到多平台×多語言，版本散落漏發重複發。",
+    "type": "",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/wdzcyf"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/HJ7xU"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/63e829d538"
+      }
+    ]
+  },
+  {
+    "slug": "polyglot-study-os-notion",
+    "name": "Polyglot Study OS — Notion Template Kit",
+    "price_usd": 11,
+    "pain_point": "同時學多語言，單字/紀錄/考試倒數散落多個 app。",
+    "type": "",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/polyglot-study-os-notion"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/GE0UJ"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/239cf89d56"
+      }
+    ]
+  },
+  {
+    "slug": "scope-creep-defense-calculator",
+    "name": "Scope Creep Defense Calculator",
+    "price_usd": 13,
+    "pain_point": "客戶不斷加需求免費改稿，免費工時吃掉利潤。",
+    "type": "",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/zhzep"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/UXesQ"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/bb995fea1e"
+      }
+    ]
+  },
+  {
+    "slug": "scope-creep-guard",
+    "name": "Scope Creep Guard — Price the Extra Before You Start Working for Free",
+    "price_usd": 10,
+    "pain_point": "Fixed-fee freelancers absorb 'one more thing' requests for free; small extras compound into a large effective pay cut and they lack a calm written way to price them.",
+    "type": "",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/wscaoj"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/akjEr"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/1a0b5cac7c"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/scope-creep-guard"
+      }
+    ]
+  },
+  {
+    "slug": "brand-deal-pricer",
+    "name": "Brand Deal Pricer — Price the Video, the Usage Rights, and the Exclusivity",
+    "price_usd": 12,
+    "pain_point": "Creators quote one blended number for brand deals and give away paid-ad usage, whitelisting and category exclusivity for free — often the most valuable part of the deal.",
+    "type": "",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/psiszl"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/ylh2m"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/3c57c321c8"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/brand-deal-pricer"
+      }
+    ]
+  },
+  {
+    "slug": "etsy-true-profit-pricer",
+    "name": "Etsy True Profit Pricer — Know What You Keep Before You List",
+    "price_usd": 9,
+    "pain_point": "Etsy sellers price by gut; four fees on different bases plus Offsite Ads 12-15% silently erase profit after materials, postage and their own time.",
+    "type": "",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/LqSmW"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/3fce6be2d1"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/etsy-true-profit-pricer"
+      }
+    ]
+  },
+  {
+    "slug": "airbnb-reprice-calculator",
+    "name": "Airbnb Reprice Calculator — Keep Your Old Payout After the 15.5% Fee",
+    "price_usd": 12,
+    "pain_point": "Airbnb's 2026 single 15.5% host-only fee comes out of the payout and the cleaning fee; hosts who kept old split-fee prices took a silent pay cut and cleaning fees now lose money per turnover.",
+    "type": "",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/wkLJD"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/ed88199eaf"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/airbnb-reprice-calculator"
+      }
+    ]
+  },
+  {
+    "slug": "cleaning-quote-pricer",
+    "name": "Cleaning Quote Pricer — Price the Job From Your Real Costs",
+    "price_usd": 12,
+    "pain_point": "Solo cleaners and small residential teams quote by guess and forget payroll burden, drive time, vehicle, supplies and overhead, so busy weeks still lose money.",
+    "type": "",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/tGVIF"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/f992b1490c"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/cleaning-quote-pricer"
+      }
+    ]
+  },
+  {
+    "slug": "menu-food-cost-pricer",
+    "name": "Menu Food Cost Pricer — Know What Every Plate Really Costs",
+    "price_usd": 12,
+    "pain_point": "Small restaurants/cafés price by feel; yield, packaging, tax-inclusive prices, labour and 30% delivery commission silently erase margin.",
+    "type": "",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/4BJnY"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/f475c63be4"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/menu-food-cost-pricer"
+      }
+    ]
+  },
+  {
+    "slug": "review-reply-writer",
+    "name": "Review Reply Writer — Answer Any Google Review Calmly, in One Minute",
+    "price_usd": 9,
+    "pain_point": "Local business owners reply to bad Google reviews in anger or leave them for weeks; the reply is read by every future customer deciding whether to call.",
+    "type": "",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/ZQd6V"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/eab7b109f6"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/review-reply-writer"
+      }
+    ]
+  },
+  {
+    "slug": "quote-follow-up-writer",
+    "name": "Quote Follow-Up Writer — Turn Quote Silence Into Answers",
+    "price_usd": 12,
+    "pain_point": "Trades, home-service owners and freelancers send a quote and hear silence; they chase awkwardly once or give up, losing jobs that were only un-followed-up.",
+    "type": "",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/WeoxC"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/11291f0067"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/quote-follow-up-writer"
+      }
+    ]
+  },
+  {
+    "slug": "lesson-package-ledger-notion",
+    "name": "Lesson Package Ledger — Notion Blueprint for Private Tutors",
+    "price_usd": 12,
+    "pain_point": "Private tutors selling prepaid lesson packages lose count of lessons remaining, package expiries, no-shows and unpaid balances.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/GyD7C"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/6d9264f4a3"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/lesson-package-ledger-notion-blueprint-for-private-tutors"
+      }
+    ]
+  },
+  {
+    "slug": "osh-level-b-exam-drill",
+    "name": "乙級職業安全衛生管理員｜原創情境模擬題庫（離線互動版）",
+    "price_usd": 9,
+    "pain_point": "考生背官方免費題庫答案，情境與計算數字一換就卡住；需要原創情境判斷+計算特訓與白話詳解。",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/1D5zu"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/5a46720608"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/osh-level-b-exam-drill"
+      },
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/spespo"
+      }
+    ]
+  },
+  {
+    "slug": "rate-raise-planner",
+    "name": "Rate Raise Planner — Raise Prices Without Losing the Math",
+    "price_usd": 12,
+    "pain_point": "Recurring-service owners and freelancers have not raised prices in years because they fear every client will leave; costs rose while prices stayed stuck.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/lbr2B"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/6d8623288f"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/rate-raise-planner"
+      }
+    ]
+  },
+  {
+    "slug": "grant-deadline-ledger-notion",
+    "name": "Grant Deadline Ledger — Notion Blueprint for Small Nonprofits",
+    "price_usd": 12,
+    "pain_point": "Small nonprofits miss LOI/report/renewal dates scattered across email and portals; one or two people carry every grant date.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/IQDGx"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/af4126a9f6"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/grant-deadline-ledger"
+      }
+    ]
+  },
+  {
+    "slug": "digital-sat-math-drill",
+    "name": "Digital SAT Math Drill — 87 Original Questions, Timed Mock & Wrong-Question Notebook",
+    "price_usd": 15,
+    "pain_point": "Digital SAT math prep is rented by the month ($99/30 days UWorld, $49/month Magoosh) and expires; students want a finishable offline set with explanations and a wrong-question notebook.",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/542co"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/98ab423d2f"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/digital-sat-math-drill"
+      }
+    ]
+  },
+  {
+    "slug": "no-show-shield",
+    "name": "No-Show Shield — Price the Deposit, Write the Policy, Fill the Empty Slot",
+    "price_usd": 12,
+    "pain_point": "Appointment businesses lose thousands a year to no-shows and late cancels, but guess at deposit size and dread enforcing a policy they never wrote down.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/Ux9HQ"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/b71e6bd84e"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/no-show-shield"
+      }
+    ]
+  },
+  {
+    "slug": "podcast-guest-pipeline-notion",
+    "name": "Podcast Guest Pipeline — Notion Blueprint for Interview Shows",
+    "price_usd": 12,
+    "pain_point": "Interview podcasters run out of confirmed guests: outreach starts too late, invites never get followed up, good guests go cold, and recorded episodes sit unpublished for months.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/15MpR"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/8c52f9d7b2"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/podcast-guest-pipeline"
+      }
+    ]
+  },
+  {
+    "slug": "post-office-exam-drill",
+    "name": "郵局招考內勤互動題庫 — 櫃台業務／郵務處理原創模擬 180 題",
+    "price_usd": 11,
+    "pain_point": "郵局內勤考生紙本對答案慢、錯題無法系統複習；116年甄試規劃正取1,908名，備考窗口進行中。",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/Egapf"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/670edcdb91"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/post-office-exam-drill"
+      },
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/sbomqd"
+      }
+    ]
+  },
+  {
+    "slug": "custom-cake-quote-pricer",
+    "name": "Custom Cake Quote Pricer — Price the Cake, Not Just the Ingredients",
+    "price_usd": 12,
+    "pain_point": "Home bakers price custom cakes from grocery-store tags / ingredients x3, forgetting hours, supplies and overhead, paying themselves ~$6.70/hr.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/m9dPn"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/84f3abd899"
+      }
+    ]
+  },
+  {
+    "slug": "small-landlord-ledger-notion",
+    "name": "Small Landlord Ledger — Notion Blueprint for 1–10 Units",
+    "price_usd": 12,
+    "pain_point": "Small landlords (1-10 units) run rent, repairs and lease dates from text threads, a late spreadsheet and memory; overdue rent, forgotten repairs and missed renewals cost money.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/fz0GU"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/23ec017c3f"
+      }
+    ]
+  },
+  {
+    "slug": "ap-physics-1-drill",
+    "name": "Guide to AP® Physics 1 — 96 Original Questions, Timed Mock & Wrong-Question Notebook",
+    "price_usd": 15,
+    "pain_point": "AP Physics 1 question banks are rented by access period (UWorld from $39/30 days, Albert $79/subject, Fiveable $79/year) and can expire before the May exam; students want a finishable offline set they own, with explanations and a wrong-question notebook.",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/7pLlx"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/6063e2007a"
+      }
+    ]
+  },
+  {
+    "slug": "craft-fair-booth-check",
+    "name": "Craft Fair Booth Check — Is This Booth Fee Worth Paying?",
+    "price_usd": 9,
+    "pain_point": "Makers must pay craft fair / market booth fees before knowing footfall, and usually count only the fee — forgetting travel, card fees, materials and their own time — so busy markets still lose money.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/hLiAQ"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/71104d71f3"
+      }
+    ]
+  },
+  {
+    "slug": "wedding-vendor-deposit-ledger-notion",
+    "name": "Wedding Vendor Deposit Ledger — Notion Blueprint for Deposits, Balances & Due Dates",
+    "price_usd": 9,
+    "pain_point": "Couples/planners lose track of vendor deposits, final balances and due dates across email threads and screenshots; a missed balance can breach the contract.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/rIWL1"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/6a57a7b7ef"
+      }
+    ]
+  },
+  {
+    "slug": "admin-police-exam-drill",
+    "name": "四等行政警察｜刑法・警察法規・犯罪學原創情境模擬題庫（離線互動版）",
+    "price_usd": 11,
+    "pain_point": "四等行政警察考生背法條但情境一換就卡住：警察法規八部法律選擇題考得細、刑法重要件操作、犯罪學重理論應用，需要原創情境判斷特訓與白話詳解。",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/FGxuH"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/42b40e145f"
+      },
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/hfiseu"
+      }
+    ]
+  },
+  {
+    "slug": "stockout-shield-reorder-calculator",
+    "name": "Stockout Shield — Reorder Point Calculator for Small Shops",
+    "price_usd": 10,
+    "pain_point": "Small shops discover stockouts when a customer asks; supplier lead times turn that into lost sales, while over-ordering ties cash up for hundreds of days.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/xn91z"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/065dee1ee0"
+      }
+    ]
+  },
+  {
+    "slug": "pet-sitter-booking-ledger-notion",
+    "name": "Pet Sitter Booking Ledger — Notion Blueprint for Solo Pet Sitters & Dog Walkers",
+    "price_usd": 12,
+    "pain_point": "Solo pet sitters/dog walkers run bookings from text threads: feeding amounts, keys, deposits and visit proof scattered; holiday weeks overbook; completed bookings go unpaid.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/bOjfT"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/da1b519774"
+      }
+    ]
+  },
+  {
+    "slug": "ap-calculus-ab-bc-drill",
+    "name": "Guide to AP® Calculus AB & BC — 100 Original Questions, Timed Mock & Wrong-Question Notebook",
+    "price_usd": 15,
+    "pain_point": "AP Calculus students run out of free official MCQ practice; subscription banks (UWorld $99/30d, Albert $79/subject) expire, sometimes before the May exam.",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/p9aA1"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/84f3051791"
+      }
+    ]
+  },
+  {
+    "slug": "load-verdict-owner-operator",
+    "name": "Load Verdict — Owner-Operator Load Checker: Take It, Counter, or Walk Away",
+    "price_usd": 12,
+    "pain_point": "Owner-operators judge loads by the loaded-mile rate and ignore deadhead to pickup and after delivery, so a $2.50/mi load can pay ~$48 for the day after real costs.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/Coc1V"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/9a7faa5b0b"
+      }
+    ]
+  },
+  {
+    "slug": "brand-deal-terms-ledger-notion",
+    "name": "Brand Deal Terms Ledger — Notion Blueprint for Creators",
+    "price_usd": 12,
+    "pain_point": "Creators track brand deals until posting, then lose the terms: payment-due dates pass unchased, usage licences expire while ads still run, and exclusivity end dates are forgotten — so renewals go unquoted and competitor deals get wrongly declined or accidentally breached.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/i1LuH"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/0c7d653d6c"
+      }
+    ]
+  },
+  {
+    "slug": "teacher-education-professional-exam-drill",
+    "name": "教甄教育專業科目｜原創情境模擬題庫（離線互動版）",
+    "price_usd": 11,
+    "pain_point": "教甄考生背教育理論，情境一換就卡住；歷屆題庫書無即時批改與錯題本。",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/MbCcy"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/8cbf1bf8bc"
+      }
+    ]
+  },
+  {
+    "slug": "wholesale-order-guard",
+    "name": "Wholesale Order Guard — Judge the Stockist Order Before You Fund It",
+    "price_usd": 9,
+    "pain_point": "Small brands fund production now and wait Net 30-60 for payment; allowances, returns, freight and carry cost turn a 'big order' into a cash trap.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/h8ZVa"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/b79baff9a5"
+      }
+    ]
+  },
+  {
+    "slug": "subcontractor-coi-ledger-notion",
+    "name": "Subcontractor COI & License Ledger — Notion Blueprint for Contractors",
+    "price_usd": 12,
+    "pain_point": "Small contractors/property managers lose track of subcontractor insurance certificate (GL/auto/workers comp/umbrella) and license expiries buried in PDFs/inboxes; lapses surface at claim/audit time.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/mJI1G"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/a1190b3dd6"
+      }
+    ]
+  },
+  {
+    "slug": "ib-math-aa-drill",
+    "name": "IB Math AA (HL & SL) — 75 Original Questions, Timed Mock & Wrong-Question Notebook",
+    "price_usd": 15,
+    "pain_point": "IB Math AA HL hardest topics (proof/induction, complex numbers, DEs, Bayes, 3D vectors) need fast trap-spotting drill; main banks are expensive subscriptions ($249/course Revision Village).",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/arUqe"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/d47a3a2688"
+      }
+    ]
+  },
+  {
+    "slug": "ad-breakeven-guard",
+    "name": "Ad Break-Even Guard — Know the ROAS Below Which Every Ad Order Loses Money",
+    "price_usd": 12,
+    "pain_point": "Shopify/ecom sellers judge ads by one store-wide break-even ROAS, hiding products that lose money on every ad-driven order; Ads Manager ROAS ignores COGS, shipping, discounts, fees, returns.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/FM4i9"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/875f72aec4"
+      }
+    ]
+  },
+  {
+    "slug": "renovation-change-order-ledger-notion",
+    "name": "Renovation Change-Order Ledger — Notion Blueprint for Change Orders, Draws & Contingency",
+    "price_usd": 11,
+    "pain_point": "Homeowners leak renovation budget through unpriced change orders and draws released before milestones are verified; contingency burn invisible until too late.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/2UGv8"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/186ee6e4ba"
+      }
+    ]
+  },
+  {
+    "slug": "fire-police-exam-drill",
+    "name": "四等消防警察｜原創情境模擬題庫（離線互動版）",
+    "price_usd": 11,
+    "pain_point": "四等消防警察考生背法規數字易混淆：防火管理人備查天數、檢修申報頻率與罰鍰、各災害主管機關、公共危險物品六類；歷屆題庫書無即時批改與錯題本。",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/HgSVx"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/ac626aabd1"
+      }
+    ]
+  },
+  {
+    "slug": "booth-rent-verdict",
+    "name": "Booth Rent Verdict — Can Your Chair Cover the Rent?",
+    "price_usd": 12,
+    "pain_point": "Booth/suite renters sign rent without knowing clients/week to break even; weekly rent ×4 hides a month/year; rent vs commission crossover unknown.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/dOGno"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/2e32e58712"
+      }
+    ]
+  },
+  {
+    "slug": "gsat-physics-interactive",
+    "name": "116學測自然衝刺互動題庫・物理篇",
+    "price_usd": 10,
+    "price_twd": 299,
+    "pain_point": "116學測物理60題原創模擬，6單元，即時批改、計時模考、錯題本，離線使用。",
+    "type": "exam-question-bank",
+    "summary": "60 題・6 單元",
+    "links": [
+      {
+        "platform": "蝦皮",
+        "url": "https://shopee.tw/product/56512833/44723402374"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/Z2ol6"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/180634918f"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/gsat-physics-interactive"
+      },
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/lqbldd"
+      }
+    ]
+  },
+  {
+    "slug": "fintech-cert-interactive",
+    "name": "金融科技力知識檢定互動題庫",
+    "price_usd": 12,
+    "price_twd": 349,
+    "pain_point": "金融科技力知識檢定80題原創模擬，8單元，即時批改、計時模考、錯題本，離線使用。",
+    "type": "exam-question-bank",
+    "summary": "80 題・8 單元",
+    "links": [
+      {
+        "platform": "蝦皮",
+        "url": "https://shopee.tw/product/56512833/52273387359"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/BOegt"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/e31a2b955a"
+      },
+      {
+        "platform": "itch.io",
+        "url": "https://jungluchen.itch.io/fintech-cert-interactive"
+      },
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/fiboui"
+      }
+    ]
+  },
+  {
+    "slug": "open-house-follow-up-ledger-notion",
+    "name": "Open House Follow-Up Ledger — Notion Blueprint: 14-Day Cadence, Has-Agent Flag & Overdue List",
+    "price_usd": 12,
+    "pain_point": "Open-house sign-in sheets go cold: no next-touch date, no has-agent flag, no consent guardrail, so follow-up happens late or never.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/nahgg"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/q758T"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/098cbd0bf4"
+      }
+    ]
+  },
+  {
+    "slug": "ap-biology-drill",
+    "name": "Guide to AP® Biology — 96 Original Questions, Timed Mock & Wrong-Question Notebook",
+    "price_usd": 15,
+    "pain_point": "AP Biology question banks are rented by access period and can expire before the May exam; students want a finishable offline set they own, with explanations and a wrong-question notebook.",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/jy3WM"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/a0845b29d7"
+      }
+    ]
+  },
+  {
+    "slug": "course-launch-break-even",
+    "name": "Course Launch Break-Even — How Many Students Before You Earn?",
+    "price_usd": 9,
+    "pain_point": "Course creators price by list price x hoped-for students, forgetting average discounts, refunds, platform/payment fees, affiliate cuts and support time; they launch without knowing break-even students, needed conversion, or when a monthly-fee platform beats a %-fee one.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/v6b2O"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/f5ca7e1d48"
+      }
+    ]
+  },
+  {
+    "slug": "retainer-hours-ledger-notion",
+    "name": "Retainer Hours Ledger — Notion Blueprint for Freelancers & Consultants",
+    "price_usd": 12,
+    "pain_point": "Fixed retainer fee, unlogged 20-minute requests, rollover never written down — overage gets absorbed from memory.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/nxolhw"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/YtAf3"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/ac84c4940e"
+      }
+    ]
+  },
+  {
+    "slug": "civil-service-common-subjects-drill",
+    "name": "高普考共同科目｜法學知識與英文＋國文測驗 原創情境模擬題庫（離線互動版，72 題）",
+    "price_usd": 10,
+    "pain_point": "高普考共同科目橫跨憲法、法學緒論、英文與國文測驗，考生缺一份即時批改、錯題本與計時模考的原創練習；題庫書 NT$490–630 且無互動。",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/ldazxk"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/wjv2P"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/27c9219c66"
+      }
+    ]
+  },
+  {
+    "slug": "expiry-rescue-fefo-forecaster",
+    "name": "Expiry Rescue — FEFO Waste Forecaster for Small Shops & Cafés (Offline Tool)",
+    "price_usd": 12,
+    "pain_point": "小店、咖啡店與烘焙坊只看得到到期日清單，看不到哪一批貨會在到期日還剩多少賣不掉；新貨壓在舊貨前面，過期浪費默默吃掉利潤。",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/4W7EF"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/db09162334"
+      }
+    ]
+  },
+  {
+    "slug": "saas-seat-waste-ledger-notion",
+    "name": "SaaS Seat Waste Ledger — Notion Blueprint for Small Teams",
+    "price_usd": 9,
+    "pain_point": "小團隊付費席位多於實際使用席位，舊工具與試用轉付費在續約日才被發現，年費方案還常需提前 14–45 天通知取消。",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/xKOSs"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/fbcdc06360"
+      }
+    ]
+  },
+  {
+    "slug": "ib-math-ai-drill",
+    "name": "IB Math AI (HL & SL) — 80 Original Questions, Timed Mock & Wrong-Question Notebook",
+    "price_usd": 15,
+    "pain_point": "IB Math AI 的財務數學、建模、統計（chi-square、t-test）與微積分需要可完成、附詳解與錯題本的原創練習；主場題庫 Revision Village 一科 US$249、Save My Exams 年費 £60–120。",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/ucukgb"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/eJx9l"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/d8a991abbd"
+      }
+    ]
+  },
+  {
+    "slug": "tip-pool-splitter",
+    "name": "Tip Pool Splitter — Split Tonight's Tips by Hours or Role Points, Exact to the Cent (Offline Tool)",
+    "price_usd": 9,
+    "pain_point": "Restaurant, cafe and bar teams argue at close because tip-pool splits by hours vs role points are done by hand and shares don't add up to the pool. This offline tool splits by points x hours, hours only, or evenly (optional FOH/BOH split first), exact to the cent, with a printable settlement sheet and payroll CSV.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/31mdO"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/8168464eb8"
+      }
+    ]
+  },
+  {
+    "slug": "service-due-ledger-notion",
+    "name": "Service Due Ledger — Notion Blueprint for Cafés & Small Kitchens",
+    "price_usd": 12,
+    "pain_point": "Cafés and small kitchens keep equipment service — espresso descale, water filter, fridge coils, dishwasher, extraction hood — in one person's memory, so preventive jobs slip until a Saturday breakdown. This Notion blueprint links Equipment, Service Tasks, Service Log and Vendors, calculates next due from last done + interval, flags OVERDUE / BOOK NOW, watches warranty expiry at 90 days, and logs breakdown cost and downtime against preventive spend.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/R3JWF"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/6f1b17225e"
+      }
+    ]
+  },
+  {
+    "slug": "securities-salesperson-exam-drill",
+    "name": "證券商業務員（初業）互動題庫 — 原創模擬 90 題｜即時批改・錯題本・計時模考・速查卡（離線 HTML）",
+    "price_usd": 11,
+    "pain_point": "證券商業務員（初業）考生背歷屆題答案，法規概念與計算數字一換就卡住；需要原創模擬題自我檢測：證券法規概念 30、證券交易實務 25、投資學概論 20、財務分析 15，單元練習即時批改附白話詳解、計時模考 50 題／60 分鐘、錯題本自動收錄、速查卡，離線 HTML 買斷不續訂，附 12 題免費試讀。非官方原創模擬，未抄錄歷屆試題。",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/OF2CP"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/6811ed8e03"
+      }
+    ]
+  },
+  {
+    "slug": "gift-card-liability-guard",
+    "name": "Gift Card Liability Guard — Know Exactly What Your Shop Still Owes (Offline Tool)",
+    "price_usd": 12,
+    "pain_point": "Cafés, salons, spas, boutiques and studios sell gift cards in December and mistake the cash for profit, then get ambushed by January redemptions and cannot state their outstanding gift-card liability at month-end. This offline HTML ledger tracks paid/bonus/store-credit/donated cards separately, flags dormant balances untouched 90+ days, shows monthly issued-vs-redeemed movement, and reconciles the ledger against the POS total and the books liability balance with the exact variance. CSV import/export, printable month-end sheet, sample data and tutorial included; data stays in the browser.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/VzlX3"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/229ad38238"
+      }
+    ]
+  },
+  {
+    "slug": "repair-bench-ledger-notion",
+    "name": "Repair Bench Ledger — Notion Blueprint for Repair Shops",
+    "price_usd": 9,
+    "pain_point": "Bike, phone, appliance, instrument and electronics repair benches track jobs on sticky notes: finished items sit on the shelf unpaid, parts run late without telling the customer, and approval requests go unanswered. This Notion blueprint (Customers / Repair Jobs / Parts Orders) flags READY — CALL TODAY, APPROVAL WAITING, ETA MISSED and PROMISE MISSED every morning, tracks deposits, balances due and parts margin, calculates warranty end from pickup, and includes intake discipline fields (fault in the customer's words, accessories left, condition at intake), copy-ready customer messages, CSV seed data and a worked example. Honest note: build blueprint + CSV, not a one-click duplicate link.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/fyqWA"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/556fcc5f9a"
+      }
+    ]
+  },
+  {
+    "slug": "ap-chemistry-drill",
+    "name": "AP® Chemistry Drill — 90 Original Questions, Offline",
+    "price_usd": 15,
+    "pain_point": "AP Chemistry students face 60 multiple-choice questions in 90 minutes across 9 units, but the big question banks are subscriptions that expire: UWorld AP Chemistry practice tests start at $39 and Albert is about $79 per subject (checked 2026-12-20). This is a finishable offline drill file you own: 90 original questions (10 per unit, all 9 units) with worked explanations, unit practice with instant grading, a 60-question / 90-minute timed mock, a wrong-question notebook, progress stats and a concept quick card, plus a free 18-question trial. Honest limits: multiple-choice only, no FRQ grading, all questions original and not official; pair with free official practice from AP Classroom, AP Central and Khan Academy.",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/08Wq3"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/3c3d83e28e"
+      }
+    ]
+  },
+  {
+    "slug": "free-shipping-threshold-guard",
+    "name": "Free Shipping Threshold Guard — Set the Number From Your Real Orders (Offline Tool)",
+    "price_usd": 9,
+    "pain_point": "Shopify, Etsy and WooCommerce sellers copy a round free-shipping threshold like $75 without checking their own orders: shoppers who already clear it get shipping free for nothing, and thresholds below break-even lose money on every stretched basket. This offline tool takes 50-200 real order subtotals, shows AOV/median/75th percentile, computes the break-even threshold, and judges candidate numbers by free riders, stretch-band shoppers, promo-code stacking, return-shipping reserve and net dollars per month vs today — including the honest answer when no threshold pays on stretch alone.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/gl6vf"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/afd8250dc3"
+      }
+    ]
+  },
+  {
+    "slug": "equipment-rental-return-ledger-notion",
+    "name": "Equipment Rental Return Ledger — Notion Blueprint for Small Rental Businesses",
+    "price_usd": 12,
+    "pain_point": "Small tool, AV and cleaning-equipment rental owners track who has what, due dates, deposits and damage in notebooks and chat threads, so late items go unchased, partial returns are forgotten, and deposit refunds are argued from memory. This Notion blueprint (5 linked databases, CSV seed data) shows what is out, what is overdue, what is only partly back, deposits held kept separate from revenue, and the exact refund due or extra owed on every return.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/QxMFE"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/910d0a76c9"
+      }
+    ]
+  },
+  {
+    "slug": "bookkeeper-exam-drill",
+    "name": "記帳士四科專業科目｜原創情境模擬題庫 90 題（離線互動版）",
+    "price_usd": 15,
+    "pain_point": "記帳士考生面對四科專業科目（會計學概要、稅務相關法規概要、記帳相關法規概要、租稅申報實務），補習課程動輒 NT$18,000–44,800、五科互動筆記約 NT$1,149；自修者需要一份做得完、逐題有白話詳解、能專刷錯題的精簡題庫。這份 90 題原創情境模擬（會計 30／稅務法規 20／記帳法規 20／租稅申報概念與計算 20）附即時批改、45 題計時模考、錯題本與速查卡，離線 HTML 買斷。誠實標示：非官方原創模擬、不含國文作文、不提供申論批改。",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/Fo5Vz"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/25918fc4e9"
+      }
+    ]
+  },
+  {
+    "slug": "chargeback-reply-builder",
+    "name": "Chargeback Reply Builder — Answer the Exact Dispute Reason Before the Deadline (Offline Tool)",
+    "price_usd": 12,
+    "pain_point": "A chargeback takes the money first and gives a seller days, not weeks, to answer. Sellers lose winnable cases by arguing the wrong point, attaching evidence the dispute reason does not care about, or replying late. This offline tool maps 6 dispute reasons to weighted evidence checklists with critical items flagged, scores what is attached, counts down to the deadline on the notice, shows fight-or-accept math with the break-even win chance, and generates a rebuttal letter plus a customer-withdrawal email from the seller's own facts.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/maMUy"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/f6a524f0af"
+      }
+    ]
+  },
+  {
+    "slug": "punch-list-closeout-ledger-notion",
+    "name": "Punch List Closeout Ledger — Notion Blueprint for Small Contractors & Remodelers",
+    "price_usd": 12,
+    "pain_point": "小承包商工程收尾的缺失項目散落在訊息串：沒負責人、沒照片、沒驗收狀態，尾款被卡住還引發爭議。",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/APODY"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/cf16d378e2"
+      }
+    ]
+  },
+  {
+    "slug": "ap-psychology-drill",
+    "name": "AP® Psychology Drill — 100 Original Questions, Offline",
+    "price_usd": 15,
+    "pain_point": "AP Psychology students face 75 scenario-based multiple-choice questions in 90 minutes across 5 units, but the big question banks are subscriptions that expire: UWorld AP question banks start at $39, Albert is about $79 per subject and Fiveable about $79/year (checked 2026-12-20). This is a finishable offline drill file you own: 100 original scenario-based questions (20 per unit, all 5 units, research methods woven through) with explanations that say why the tempting distractor fails, unit practice with instant grading, a 75-question / 90-minute timed mock, a wrong-question notebook, progress stats and a concept quick card, plus a free 20-question trial. Honest limits: multiple-choice only, no AAQ/EBQ free-response grading, all questions original and not official; pair with free official practice from AP Classroom, AP Central and Khan Academy.",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/681bF"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/f5c6783e09"
+      }
+    ]
+  },
+  {
+    "slug": "landed-cost-allocator",
+    "name": "Landed Cost Allocator — Split One Shipment Across Every SKU (Offline Tool)",
+    "price_usd": 17,
+    "pain_point": "Small importers receive one shipment with several SKUs and one freight bill, then split it by goods value or evenly — so the cheap bulky SKU looks profitable and the expensive compact one looks like a loser, and prices get set on fiction. Competing landed-cost workbooks run US$29–49 and are heavy multi-tab spreadsheets. This single offline tool allocates freight by volume/weight/value/units and other fees separately, applies per-SKU duty from rates you enter, reconciles to the cent, and shows landed cost per unit, margin at your current price, the price for your target margin, plus a +10/+25-point tariff stress test. Honest limits: duty rates are user-entered (no HTS lookup), it is a planning tool not customs advice, and margin is before platform fees, returns and ads.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/uinKa"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/d6d462a592"
+      }
+    ]
+  },
+  {
+    "slug": "client-close-ledger-notion",
+    "name": "Client Close Ledger — Notion Blueprint for Bookkeepers",
+    "price_usd": 15,
+    "pain_point": "Month-end close stalls waiting for client documents that arrive late, arrive wrong, or never arrive — while every client targets the same close day and one unanswered question blocks the lock. Competing bookkeeper close templates run US$24–39. This single-purpose Notion blueprint (build guide + CSV seed data, free plan) puts every client close on one board: staggered target close days, a day-1 request / day-5 chase / day-6+ escalation rhythm with a late track, wrong-file send-back flags, reconciliation differences that must hit zero, open questions as one list with amounts, and a DO NOT LOCK gate while documents are missing, questions unanswered or any rec is off. Copy-ready chase and delivery messages included; titles/summaries in Japanese, Korean, Traditional Chinese, Spanish and German. Honest limits: blueprint + CSV, not a one-click duplicate; it tracks the close process, does not connect to QuickBooks/Xero/banks, and is not accounting or tax advice.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/aSHGy"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/42d88fe095"
+      }
+    ]
+  },
+  {
+    "slug": "gsat-english-grammar-drill",
+    "name": "高中英文文法互動題庫｜學測克漏字・文意選填導向 原創模擬 90 題（離線互動版）",
+    "price_usd": 10,
+    "pain_point": "學測英文沒有獨立文法大題，文法卻同時決定綜合測驗（克漏字）、文意選填與中譯英的得分；紙本克漏字題本約 NT$250–351、文法講義 NT$330–800，做完對答案也看不出自己錯在哪個規則。這份 90 題原創單句克漏字（六大單元各 15 題：時態語態一致、關係與名詞子句、分詞構句倒裝強調、假設語氣、連接詞介系詞搭配、詞性與文意選填技巧）逐題繁中詳解，說明規則也說明干擾選項為何錯，附 30 題計時模考、錯題本、進度與速查卡，離線 HTML 買斷，附 18 題免費試讀。誠實標示：非官方原創模擬、非歷屆試題、不含作文與中譯英批改。",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/p1cQR"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/e71bdd4468"
+      },
+      {
+        "platform": "蝦皮",
+        "url": "https://shopee.tw/product/56512833/45923440002/"
+      }
+    ]
+  },
+  {
+    "slug": "wedding-package-profit-guard",
+    "name": "Wedding Package Profit Guard — Price the Invisible Hours Before You Quote (Offline Tool)",
+    "price_usd": 13,
+    "pain_point": "Wedding photographers price the coverage day and give away the invisible hours: culling and editing hundreds of images, admin, the engagement session, album design and travel, plus the second shooter and album wholesale. An 8-hour wedding is really about 31 hours of work, so a $2,800 quote can quietly pay $61 an hour and a 10% discount drops it to $52. This offline tool totals the real hours, true cost, floor price and a suggested price at your target margin after payment fees, checks any quote or discount against your effective hourly rate, and prices add-ons (extra hour including its editing, second shooter, engagement session, album) at the same margin. One HTML file, tutorial and three worked samples included; no spreadsheet, no subscription.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/kCpWG"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/8d81199f44"
+      }
+    ]
+  },
+  {
+    "slug": "vaccine-gate-ledger-notion",
+    "name": "Vaccine Gate Ledger — Notion Blueprint for Dog Boarding & Daycare",
+    "price_usd": 12,
+    "pain_point": "Small dog boarding, daycare and grooming businesses find out a rabies, DHPP or Bordetella record has run out at the front desk on the morning of the stay — and a record current at check-in can still expire before checkout. Competing pet-business Notion templates run US$19–29. This single-purpose Notion blueprint (build guide + CSV seed data, free plan) clears a pet only if every required record stays current through checkout: one row per required vaccine with the expiry copied from the certificate (never a guessed interval), earliest-expiry flags, blank dates that read MISSING instead of current, a DO NOT CHECK IN gate for missing, expired or expires-during-stay records, medical exemptions recorded as exemptions with the vet letter, and a 45/21/7-day owner reminder ladder with copy-ready messages and a front-desk refusal script. Titles/summaries in Japanese, Korean, Traditional Chinese, Spanish and German. Honest limits: blueprint + CSV, not a one-click duplicate; it does not email owners automatically or decide which vaccines you require, and is not veterinary or legal advice.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/jqmM5"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/8ef6dacecc"
+      }
+    ]
+  },
+  {
+    "slug": "ap-statistics-drill",
+    "name": "AP® Statistics Drill — 100 Original Questions for the New 2026–27 Exam, Offline",
+    "price_usd": 15,
+    "pain_point": "AP Statistics was redesigned for 2026–27: 9 units became 5, Section I is now 42 four-option questions in 90 minutes, and geometric distribution, chi-square goodness-of-fit and inference for regression slopes were removed — so old practice sets drill topics that will not be tested. Established banks charge far more (UWorld from US$39/subject, Fiveable US$79/year, Albert US$79/subject). This US$15 one-time offline HTML ZIP has 100 original questions (20 per new unit), instant grading with worked explanations, a 42-question/90-minute timed mock matching the new Section I, a wrong-question notebook, progress stats, a concept quick card covering the changes, and a free 20-question trial file. Honest limits: multiple-choice only, Section II free-response is not graded; all questions original, no official questions; AP® is a College Board trademark, not affiliated or endorsed.",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/cHl0D"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/146f2c216c"
+      }
+    ]
+  },
+  {
+    "slug": "groom-quote-guard",
+    "name": "Groom Quote Guard — Price the Coat, Not Just the Dog (Offline Tool)",
+    "price_usd": 12,
+    "pain_point": "Dog groomers pricing by weight undercharge curly, doodle, overdue and matted coats: a 52 lb doodle can take 185 minutes where a 52 lb Lab takes 120, so a guessed $110 quote quietly pays about $32 an hour. This US$12 one-time offline HTML tool estimates real table time from size, service, coat type, coat condition and handling, then gives a floor price at your target hourly pay, a suggested quote (a range until check-in when the coat is uncertain), a deposit, the maintenance rebook price, a starting-at menu by size and coat, and a copy-ready owner message explaining the price by coat, not weight. Add-ons carry price and minutes; quotes save to a log with CSV export. Honest limits: time estimates are starting points to override with your own timings, confirm coat condition at check-in, and shave down rather than de-mat when brushing out would hurt the dog. Not booking software and not veterinary, tax or legal advice.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/wb6Sh"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/2234bd7cb4"
+      }
+    ]
+  },
+  {
+    "slug": "color-formula-ledger-notion",
+    "name": "Color Formula Ledger — Notion Blueprint for Hair Colorists",
+    "price_usd": 12,
+    "pain_point": "Solo colorists and booth renters keep color formulas on index cards or in memory, so '6N, 20 vol' cannot be repeated six weeks later and patch-test records per product line are scattered. This US$12 Notion build blueprint + CSV seed data records every visit's exact formula by zone (brand + line, gram weights, developer volume, ratio, processing minutes), a patch-test record where blank reads NO RECORD and declined/reaction reads STOP, an INCOMPLETE flag for formulas missing grams or a next-time adjustment, and a rebook queue from each client's own interval. Honest limits: blueprint + CSV, not a one-click duplicate; about 35 minutes to build once on the free Notion plan; record-keeping only, not medical or legal advice — follow product directions and local rules.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/zK4Y7"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/8e1914a275"
+      }
+    ]
+  },
+  {
+    "slug": "gsat-math-a-drill",
+    "name": "學測數學A互動題庫｜原創模擬 90 題 九大單元（離線互動版）",
+    "price_usd": 10,
+    "pain_point": "116 學測數學A 2027-01-22 就考，紙本模擬題本（如戰勝數A 200 題 NT$399）對完答案只知道錯哪題、不知道錯在哪個觀念，練習 App 完整版 US$14.99。這份 90 題原創模擬（九大單元各 10 題：數與式、直線與圓、多項式、指數對數、數列級數、排列組合機率、數據分析、三角函數、向量矩陣空間）逐題繁中計算詳解，指出每個錯誤選項是怎麼算錯的，答案經程式逐題驗算；附 30 題計時模考、錯題本、進度與速查卡，離線 HTML 買斷，附 18 題免費試讀。前七單元為數A／數B共同範圍。誠實標示：非官方原創模擬、非歷屆試題、不含選填與混合題批改。",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/WTAw5"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/779581d65a"
+      },
+      {
+        "platform": "蝦皮",
+        "url": "https://shopee.tw/product/56512833/57073389300"
+      }
+    ]
+  },
+  {
+    "slug": "plate-profit-guard",
+    "name": "Plate Profit Guard — 3D Print Batch Quote Calculator (Offline Tool)",
+    "price_usd": 9,
+    "pain_point": "A full 3D-print plate looks efficient, then ties up the printer for 45 hours and eats 1.4 kg of filament once failures count. Plate Profit Guard is one offline HTML file that prices the whole plate: true cost per item (filament incl. purge waste, electricity, printer wear, handling, failed-print allowance, finishing, packaging, real shipping), break-even and target price after marketplace fees, profit per printer-hour with a queue warning, failure-rate sensitivity (0/5/10/20%), and a filament check — expected grams including failures vs. what you have on hand. Three built-in examples, copy-ready quote, CSV export, full tutorial. Honest limits: estimates from your slicer grams/hours and fee rates; not a slicer or tax advice.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/NeRs0"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/78440ef0db"
+      }
+    ]
+  }
 ]
