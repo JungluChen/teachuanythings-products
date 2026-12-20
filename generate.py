@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Generate the TeachUAnything SEO/GEO product hub (static HTML, no JS rendering).
+"""Generate the TeachUAnything SEO/GEO product hub (static HTML).
 
 Usage: python3 generate.py
 Add a product: append an entry to data/products.json (slug, name, price_usd,
 pain_point, type, links[{platform,url}]), optionally drop a compressed cover at
 assets/covers/<slug>.jpg, then re-run. Commit and push; GitHub Pages redeploys.
+Content is server-rendered HTML (crawlers/AI read it without JS); the small
+inline script only powers the category filter + search on the index.
 """
 import html, json, pathlib, re
 
@@ -19,9 +21,33 @@ def category(p):
         return "global-exam" if re.search(r"\b(AP|IB|SAT|ACT)\b", n) else "taiwan-exam"
     if "Notion" in n or p.get("type") == "notion-template": return "notion"
     return "tool"
-CATS = {"tool": ("Small Tools", "小工具"), "notion": ("Notion Templates", "Notion 模板"),
-        "taiwan-exam": ("Taiwan Exam Drills", "台灣教材"), "global-exam": ("AP / IB / SAT Drills", "全球教材")}
+CATS = {"tool": ("Small Tools", "小工具", "🧰"), "notion": ("Notion Templates", "Notion 模板", "🗂️"),
+        "taiwan-exam": ("Taiwan Exam Drills", "台灣教材", "🇹🇼"), "global-exam": ("AP / IB / SAT Drills", "全球教材", "🌍")}
+CAT_DESC = {"tool": "One pain point, one ready-to-use tool, tutorial included. 開箱即用，附教學。",
+            "notion": "Complete build blueprints + CSV seed imports, honestly labelled. 建置藍圖＋種子匯入。",
+            "taiwan-exam": "原創模擬互動題庫：即時批改、計時模考、錯題本。非官方教材。",
+            "global-exam": "Original practice questions, timed mocks, wrong-question notebook. Unofficial."}
+SUB = [
+    ("gsat", "學測"), ("fintech", "證照"), ("osh", "證照"),
+    ("police", "國考・公職"), ("post-office", "國考・公職"), ("teacher", "教甄"),
+    ("ap-", "AP"), ("ib-", "IB"), ("sat", "SAT"), ("act", "ACT"),
+    ("invoice", "Freelance"), ("rate", "Freelance"), ("scope", "Freelance"), ("quote-follow", "Freelance"),
+    ("tax", "Freelance"), ("brand-deal", "Creators"), ("podcast", "Creators"), ("creator", "Creators"),
+    ("shopify", "E-commerce"), ("etsy", "E-commerce"), ("stockout", "E-commerce"), ("wholesale", "E-commerce"), ("ad-", "E-commerce"),
+    ("airbnb", "Local Business"), ("cleaning", "Local Business"), ("menu", "Local Business"), ("cake", "Local Business"),
+    ("craft", "Local Business"), ("booth", "Local Business"), ("no-show", "Local Business"), ("review", "Local Business"),
+    ("load", "Operations"), ("landlord", "Operations"), ("wedding", "Operations"), ("pet", "Operations"),
+    ("grant", "Operations"), ("subcontractor", "Operations"), ("renovation", "Operations"), ("lesson", "Education"),
+    ("polyglot", "Education"), ("ai-implementation", "AI Consulting"),
+]
+def subcategory(p):
+    for k, v in SUB:
+        if k in p["slug"]: return v
+    return CATS[category(p)][0]
 def short(p): return re.split(r"\s[—｜|]\s", p["name"])[0].strip()
+def tagline(p):
+    parts = re.split(r"\s[—｜|]\s", p["name"], maxsplit=1)
+    return parts[1].strip() if len(parts) > 1 else ""
 def price_str(p, zh):
     if zh and p.get("price_twd"): return f"NT${p['price_twd']}（US${p['price_usd']}）"
     return f"US${p['price_usd']}"
@@ -54,7 +80,72 @@ def faqs(p):
             ("What does it cost?", f"{price_str(p,False)} as a one-time digital download via the store links below.")]
 def esc(s): return html.escape(str(s), quote=True)
 
-CSS = "body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:880px;margin:0 auto;padding:24px;line-height:1.65;color:#1a1a2e;background:#fff}img.cover{width:100%;border-radius:12px}h1{line-height:1.3}.price{font-size:1.4em;font-weight:700}.buy a{display:inline-block;margin:6px 8px 6px 0;padding:10px 18px;background:#6c3ce9;color:#fff;border-radius:8px;text-decoration:none}nav a{margin-right:14px}.card{border:1px solid #e5e5ef;border-radius:12px;padding:16px;margin:12px 0}.card img{width:100%;border-radius:8px}footer{color:#666;font-size:.9em;margin-top:40px}"
+CSS = """
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,'Segoe UI','Noto Sans TC',sans-serif;margin:0;color:#17172b;background:#f5f6fb;line-height:1.6}
+a{color:#5b2ee5;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid #e6e7f2}
+header.top .wrap{display:flex;align-items:center;gap:14px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.05rem;color:#17172b}.logo span{color:#5b2ee5}
+header.top nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+header.top nav a{color:#3c3c55;font-size:.92rem;padding:6px 12px;border-radius:999px}
+header.top nav a:hover{background:#ece9fd;text-decoration:none}
+.hero{background:linear-gradient(135deg,#241047 0%,#5b2ee5 55%,#0ea5a4 135%);color:#fff;padding:52px 0 58px}
+.hero h1{font-size:clamp(1.85rem,4.5vw,2.9rem);line-height:1.16;margin:0 0 14px}
+.hero p{max-width:740px;color:#e4defc;margin:0 0 8px;font-size:1.04rem}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:26px}
+.stats b{font-size:1.5rem;display:block;line-height:1.2}.stats span{color:#cfc6f5;font-size:.85rem}
+.toolbar{padding:18px 0 6px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{border:1px solid #d9d7ee;background:#fff;color:#3c3c55;border-radius:999px;padding:8px 16px;font-size:.94rem;cursor:pointer;font-family:inherit}
+.pill:hover{border-color:#5b2ee5;color:#5b2ee5}.pill.on{background:#5b2ee5;border-color:#5b2ee5;color:#fff;font-weight:700}
+.search{margin-left:auto;border:1px solid #d9d7ee;border-radius:999px;padding:9px 16px;font-size:.95rem;min-width:215px;background:#fff;font-family:inherit}
+section.cat{padding:26px 0 6px}
+.cat-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cat-head h2{font-size:1.5rem;margin:0}.count{background:#ece9fd;color:#5b2ee5;font-weight:700;border-radius:999px;padding:2px 11px;font-size:.85rem}
+.cat-desc{color:#5c5c74;margin:4px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e6e7f2;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(36,16,71,.13)}
+.card .thumb{display:block;aspect-ratio:16/9;overflow:hidden;background:#ece9fd}
+.card .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:7px;flex:1}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:.72rem;font-weight:700;background:#f0eefc;color:#5b2ee5;border-radius:999px;padding:2px 9px}
+.chip.sub{background:#e6f7f6;color:#0b7c7b}
+.card h3{margin:0;font-size:1.02rem;line-height:1.35}.card h3 a{color:#17172b}
+.card .tag{color:#5c5c74;font-size:.9rem;margin:0;flex:1}
+.card .row{display:flex;align-items:center;justify-content:space-between;margin-top:6px}
+.price{font-weight:800;font-size:1.12rem}.view{font-weight:700;font-size:.9rem}
+.empty{display:none;text-align:center;color:#5c5c74;padding:44px 0}
+footer{margin-top:56px;background:#17172b;color:#b9b9cf;padding:34px 0;font-size:.92rem}
+footer a{color:#d8d2ff}
+.crumbs{color:#5c5c74;font-size:.9rem;padding:20px 0 4px}
+.p-hero{display:grid;grid-template-columns:1.15fr 1fr;gap:34px;padding:14px 0 8px;align-items:start}
+.p-hero img.cover{width:100%;border-radius:18px;border:1px solid #e6e7f2;box-shadow:0 14px 34px rgba(36,16,71,.14)}
+.p-hero h1{font-size:clamp(1.45rem,3vw,2.1rem);line-height:1.28;margin:10px 0}
+.p-price{font-size:1.7rem;font-weight:800;margin:14px 0 4px}
+.buy{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.buy a{background:#5b2ee5;color:#fff;font-weight:700;padding:12px 22px;border-radius:12px}
+.buy a:hover{background:#4a23c4;text-decoration:none}
+.buy a.alt{background:#fff;color:#5b2ee5;border:1.5px solid #5b2ee5}
+.note{background:#fff7e6;border:1px solid #f2dfae;border-radius:12px;padding:12px 16px;font-size:.92rem}
+details{background:#fff;border:1px solid #e6e7f2;border-radius:12px;padding:14px 18px;margin:10px 0}
+details summary{font-weight:700;cursor:pointer}details p{color:#3c3c55;margin:8px 0 2px}
+@media(max-width:820px){.p-hero{grid-template-columns:1fr}.search{margin-left:0;width:100%}.grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}}
+"""
+
+def header():
+    links = "".join(f'<a href="{BASE}/#{cat}">{CATS[cat][2]} {CATS[cat][0]}</a>' for cat in CATS)
+    return (f'<header class="top"><div class="wrap"><a class="logo" href="{BASE}/">TeachU<span>Anything</span></a>'
+            f'<nav>{links}</nav></div></header>')
+
+def footer():
+    return ('<footer><div class="wrap">TeachUAnything — small ready-to-use tools, Notion blueprints and original exam drills. '
+            'Exam drills are unofficial original practice material. Prices as listed on the store pages.<br>'
+            'Stores: <a href="https://payhip.com/JungLuChen">Payhip</a> · <a href="https://ko-fi.com/jungluchen/shop">Ko-fi</a> · '
+            '<a href="https://jungluchan.gumroad.com">Gumroad</a> · <a href="https://jungluchen.itch.io">itch.io</a></div></footer>')
 
 def page(p):
     zh, cat, s = is_zh(p), category(p), short(p)
@@ -62,16 +153,17 @@ def page(p):
     title = (s if len(s) <= 62 else s[:62]) + ("｜TeachUAnything" if zh else " | TeachUAnything")
     desc = meta(p); cover = f"{BASE}/assets/covers/{p['slug']}.jpg"
     ld = {"@context": "https://schema.org", "@type": "Product", "name": p["name"], "description": desc,
-          "image": cover, "brand": {"@type": "Brand", "name": "TeachUAnything"},
+          "image": cover, "brand": {"@type": "Brand", "name": "TeachUAnything"}, "category": CATS[cat][0],
           "offers": {"@type": "Offer", "price": p["price_usd"], "priceCurrency": "USD",
                      "availability": "https://schema.org/InStock", "url": url}}
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
               "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs(p)]}
-    buy = "".join(f'<a href="{esc(l["url"])}" rel="noopener">{esc(l["platform"])}</a>' for l in p["links"])
-    faq_html = "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faqs(p))
+    buy = "".join(f'<a href="{esc(l["url"])}" rel="noopener" class="{"alt" if i else ""}">{"購買於" if zh else "Buy on"} {esc(l["platform"])}</a>'
+                  for i, l in enumerate(p["links"]))
+    faq_html = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faqs(p))
     pain = esc(p.get("pain_point") or "")
-    disclaimer = ("<p>非官方教材：題目為原創模擬，與考試主辦單位無關。</p>" if zh and cat.endswith("exam")
-                  else "<p>Unofficial practice material: original questions, not affiliated with or endorsed by any exam body.</p>" if cat == "global-exam" else "")
+    disclaimer = ('<p class="note">非官方教材：題目為依公開考綱撰寫的原創模擬，與考試主辦單位無關。</p>' if zh and cat.endswith("exam")
+                  else '<p class="note">Unofficial practice material: original questions, not affiliated with or endorsed by any exam body.</p>' if cat == "global-exam" else "")
     return f"""<!DOCTYPE html>
 <html lang="{'zh-Hant' if zh else 'en'}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -82,25 +174,48 @@ def page(p):
 <meta property="og:url" content="{url}"><style>{CSS}</style>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script></head>
-<body><nav><a href="{BASE}/">TeachUAnything Products</a></nav>
-<h1>{esc(p['name'])}</h1>
+<body>{header()}
+<main class="wrap">
+<p class="crumbs"><a href="{BASE}/">Home</a> › <a href="{BASE}/#{cat}">{CATS[cat][2]} {CATS[cat][0]}（{CATS[cat][1]}）</a> › {esc(subcategory(p))}</p>
+<div class="p-hero">
 <img class="cover" src="../../assets/covers/{p['slug']}.jpg" alt="{esc(s)} cover">
-<p class="price">{esc(price_str(p, zh))}</p><p>{esc(desc)}</p><p>{pain}</p>{disclaimer}
+<div>
+<div class="chips"><span class="chip">{CATS[cat][2]} {CATS[cat][0]}</span><span class="chip sub">{esc(subcategory(p))}</span></div>
+<h1>{esc(p['name'])}</h1>
+<p>{esc(desc)}</p><p>{pain}</p>{disclaimer}
+<p class="p-price">{esc(price_str(p, zh))}</p>
 <p class="buy">{buy}</p>
+<p style="color:#5c5c74;font-size:.9rem">{'電子檔案即時交付，附教學。' if zh else 'Instant digital download, tutorial included. One-time payment, no subscription.'}</p>
+</div></div>
 <h2>{'常見問題' if zh else 'FAQ'}</h2>{faq_html}
-<footer>TeachUAnything — small ready-to-use tools, Notion blueprints and original exam drills. Prices as listed on the store pages.</footer>
-</body></html>"""
+</main>{footer()}</body></html>"""
+
+def card(p):
+    cat = category(p)
+    search = esc((p["name"] + " " + subcategory(p) + " " + CATS[cat][0] + " " + CATS[cat][1]).lower())
+    return (f'<article class="card" data-cat="{cat}" data-search="{search}">'
+            f'<a class="thumb" href="products/{p["slug"]}/"><img loading="lazy" src="assets/covers/{p["slug"]}.jpg" alt="{esc(short(p))} cover"></a>'
+            f'<div class="body"><div class="chips"><span class="chip">{CATS[cat][2]} {CATS[cat][1]}</span>'
+            f'<span class="chip sub">{esc(subcategory(p))}</span></div>'
+            f'<h3><a href="products/{p["slug"]}/">{esc(short(p))}</a></h3>'
+            f'<p class="tag">{esc(tagline(p) or meta(p))}</p>'
+            f'<div class="row"><span class="price">{esc(price_str(p, is_zh(p)))}</span>'
+            f'<a class="view" href="products/{p["slug"]}/">View →</a></div></div></article>')
 
 def main():
     for p in PRODUCTS:
         d = ROOT / "products" / p["slug"]; d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(page(p))
+    counts = {cat: sum(1 for p in PRODUCTS if category(p) == cat) for cat in CATS}
+    pills = f'<button class="pill on" data-filter="all">All 全部 · {len(PRODUCTS)}</button>' + "".join(
+        f'<button class="pill" data-filter="{cat}">{CATS[cat][2]} {CATS[cat][0]} {CATS[cat][1]} · {counts[cat]}</button>' for cat in CATS)
     sections = ""
-    for cat, (en, zhname) in CATS.items():
+    for cat, (en, zhname, icon) in CATS.items():
         items = [p for p in PRODUCTS if category(p) == cat]
-        cards = "".join(f'<div class="card"><a href="products/{p["slug"]}/"><img src="assets/covers/{p["slug"]}.jpg" alt="{esc(short(p))} cover"></a>'
-                        f'<h3><a href="products/{p["slug"]}/">{esc(p["name"])}</a></h3><p>{esc(meta(p))}</p></div>' for p in items)
-        sections += f"<h2>{en}（{zhname}）</h2>{cards}"
+        sections += (f'<section class="cat" id="{cat}" data-section="{cat}"><div class="cat-head">'
+                     f'<h2>{icon} {en}（{zhname}）</h2><span class="count">{len(items)} products</span></div>'
+                     f'<p class="cat-desc">{CAT_DESC[cat]}</p>'
+                     f'<div class="grid">{"".join(card(p) for p in items)}</div></section>')
     index = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TeachUAnything Products — Tools, Notion Templates, Exam Drills</title>
@@ -108,13 +223,35 @@ def main():
 <link rel="canonical" href="{BASE}/"><meta property="og:type" content="website">
 <meta property="og:title" content="TeachUAnything Products"><meta property="og:url" content="{BASE}/">
 <meta property="og:description" content="Ready-to-use tools, Notion blueprints and original exam drills. Instant downloads from US$9.">
-<style>{CSS}</style></head><body>
-<h1>TeachUAnything Products</h1>
-<p>Small ready-to-use digital tools, Notion blueprint templates, and original interactive exam drills for Taiwan exams and AP / IB / SAT. Every product is a one-time digital download with a tutorial; exam drills are unofficial original practice questions with instant grading, timed mocks and a wrong-question notebook.</p>
-<p>開箱即用的小工具、Notion 建置藍圖模板、台灣與 AP/IB/SAT 原創互動題庫，電子檔案下載，附教學。</p>
+<style>{CSS}</style></head><body>{header()}
+<div class="hero"><div class="wrap">
+<h1>Small tools. Honest templates.<br>Exam drills that grade themselves.</h1>
+<p>開箱即用的小工具、Notion 建置藍圖、台灣與 AP/IB/SAT 原創互動題庫——電子檔案即時下載，附教學，一次買斷不訂閱。</p>
+<p>Every product solves one concrete problem, ships with a tutorial, and is priced below the big-name alternatives.</p>
+<div class="stats"><div><b>{len(PRODUCTS)}</b><span>products</span></div>
+<div><b>{counts['tool']}</b><span>small tools</span></div>
+<div><b>{counts['notion']}</b><span>Notion templates</span></div>
+<div><b>{counts['taiwan-exam'] + counts['global-exam']}</b><span>exam drills</span></div>
+<div><b>US$9+</b><span>one-time, no subscription</span></div></div>
+</div></div>
+<main class="wrap">
+<div class="toolbar"><div class="pills">{pills}
+<input class="search" id="q" type="search" placeholder="Search products… 搜尋產品" aria-label="Search products"></div></div>
 {sections}
-<footer>Stores: <a href="https://payhip.com/JungLuChen">Payhip</a> · <a href="https://ko-fi.com/jungluchen/shop">Ko-fi</a> · <a href="https://jungluchan.gumroad.com">Gumroad</a> · <a href="https://jungluchen.itch.io">itch.io</a></footer>
-</body></html>"""
+<p class="empty" id="empty">No products match. 找不到符合的產品，換個關鍵字試試。</p>
+</main>{footer()}
+<script>
+const pills=[...document.querySelectorAll('.pill')],cards=[...document.querySelectorAll('.card')],
+secs=[...document.querySelectorAll('section.cat')],q=document.getElementById('q');let f='all';
+function apply(){{const s=q.value.trim().toLowerCase();let any=false;
+cards.forEach(c=>{{const ok=(f==='all'||c.dataset.cat===f)&&(!s||c.dataset.search.includes(s));
+c.style.display=ok?'':'none';if(ok)any=true}});
+secs.forEach(sec=>{{sec.style.display=[...sec.querySelectorAll('.card')].some(c=>c.style.display!=='none')?'':'none'}});
+document.getElementById('empty').style.display=any?'none':'block'}}
+pills.forEach(b=>b.onclick=()=>{{pills.forEach(x=>x.classList.remove('on'));b.classList.add('on');f=b.dataset.filter;apply()}});
+q.oninput=apply;
+const h=location.hash.slice(1),hb=h&&document.querySelector('[data-filter="'+h+'"]');if(hb)hb.click();
+</script></body></html>"""
     (ROOT / "index.html").write_text(index)
     urls = [BASE + "/"] + [f"{BASE}/products/{p['slug']}/" for p in PRODUCTS]
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -122,9 +259,12 @@ def main():
     bots = ["Googlebot", "Bingbot", "OAI-SearchBot", "PerplexityBot", "Claude-SearchBot", "*"]
     (ROOT / "robots.txt").write_text("".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"Sitemap: {BASE}/sitemap.xml\n")
     llms = ["# TeachUAnything Products", "",
-            "Small ready-to-use digital tools, Notion blueprint templates and original interactive exam drills (Taiwan exams, AP, IB, SAT). One-time digital downloads, mostly US$9-15, sold via Payhip, Ko-fi, Gumroad, itch.io and Shopee. Exam drills are unofficial original practice questions.", "", "## Products"]
-    llms += [f"- [{p['name']}]({BASE}/products/{p['slug']}/): {meta(p)}" for p in PRODUCTS]
+            "Small ready-to-use digital tools, Notion blueprint templates and original interactive exam drills (Taiwan exams, AP, IB, SAT). One-time digital downloads, mostly US$9-15, sold via Payhip, Ko-fi, Gumroad, itch.io and Shopee. Exam drills are unofficial original practice questions.", ""]
+    for cat, (en, zhname, icon) in CATS.items():
+        llms += [f"## {en} ({zhname})", ""]
+        llms += [f"- [{p['name']}]({BASE}/products/{p['slug']}/): {meta(p)}" for p in PRODUCTS if category(p) == cat]
+        llms += [""]
     (ROOT / "llms.txt").write_text("\n".join(llms) + "\n")
-    print(f"generated {len(PRODUCTS)} product pages + index/sitemap/robots/llms")
+    print(f"generated {len(PRODUCTS)} product pages + index/sitemap/robots/llms; counts={counts}")
 
 if __name__ == "__main__": main()
