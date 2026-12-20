@@ -1154,5 +1154,22 @@
     "url": "https://ko-fi.com/s/afd8250dc3"
    }
   ]
+ },
+ {
+  "slug": "equipment-rental-return-ledger-notion",
+  "name": "Equipment Rental Return Ledger — Notion Blueprint for Small Rental Businesses",
+  "price_usd": 12,
+  "pain_point": "Small tool, AV and cleaning-equipment rental owners track who has what, due dates, deposits and damage in notebooks and chat threads, so late items go unchased, partial returns are forgotten, and deposit refunds are argued from memory. This Notion blueprint (5 linked databases, CSV seed data) shows what is out, what is overdue, what is only partly back, deposits held kept separate from revenue, and the exact refund due or extra owed on every return.",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/QxMFE"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/910d0a76c9"
+   }
+  ]
  }
 ]
