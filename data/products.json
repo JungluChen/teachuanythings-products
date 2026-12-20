@@ -901,5 +901,22 @@
     "url": "https://ko-fi.com/s/a0845b29d7"
    }
   ]
+ },
+ {
+  "slug": "course-launch-break-even",
+  "name": "Course Launch Break-Even — How Many Students Before You Earn?",
+  "price_usd": 9,
+  "pain_point": "Course creators price by list price x hoped-for students, forgetting average discounts, refunds, platform/payment fees, affiliate cuts and support time; they launch without knowing break-even students, needed conversion, or when a monthly-fee platform beats a %-fee one.",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/v6b2O"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/f5ca7e1d48"
+   }
+  ]
  }
 ]
