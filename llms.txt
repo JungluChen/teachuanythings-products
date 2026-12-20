@@ -31,6 +31,7 @@ Small ready-to-use digital tools, Notion blueprint templates and original intera
 - [Tip Pool Splitter — Split Tonight's Tips by Hours or Role Points, Exact to the Cent (Offline Tool)](https://jungluchen.github.io/teachuanythings-products/products/tip-pool-splitter/): Tip Pool Splitter is a ready-to-use digital tool, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 - [Gift Card Liability Guard — Know Exactly What Your Shop Still Owes (Offline Tool)](https://jungluchen.github.io/teachuanythings-products/products/gift-card-liability-guard/): Gift Card Liability Guard is a ready-to-use digital tool, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
 - [Free Shipping Threshold Guard — Set the Number From Your Real Orders (Offline Tool)](https://jungluchen.github.io/teachuanythings-products/products/free-shipping-threshold-guard/): Free Shipping Threshold Guard is a ready-to-use digital tool, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
+- [Chargeback Reply Builder — Answer the Exact Dispute Reason Before the Deadline (Offline Tool)](https://jungluchen.github.io/teachuanythings-products/products/chargeback-reply-builder/): Chargeback Reply Builder is a ready-to-use digital tool, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
 
 ## Notion Templates (Notion 模板)
 

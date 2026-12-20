@@ -1188,5 +1188,22 @@
     "url": "https://ko-fi.com/s/25918fc4e9"
    }
   ]
+ },
+ {
+  "slug": "chargeback-reply-builder",
+  "name": "Chargeback Reply Builder — Answer the Exact Dispute Reason Before the Deadline (Offline Tool)",
+  "price_usd": 12,
+  "pain_point": "A chargeback takes the money first and gives a seller days, not weeks, to answer. Sellers lose winnable cases by arguing the wrong point, attaching evidence the dispute reason does not care about, or replying late. This offline tool maps 6 dispute reasons to weighted evidence checklists with critical items flagged, scores what is attached, counts down to the deadline on the notice, shows fight-or-accept math with the break-even win chance, and generates a rebuttal letter plus a customer-withdrawal email from the seller's own facts.",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/maMUy"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/f6a524f0af"
+   }
+  ]
  }
 ]
