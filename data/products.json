@@ -863,5 +863,26 @@
         "url": "https://jungluchen.itch.io/fintech-cert-interactive"
       }
     ]
+  },
+  {
+    "slug": "open-house-follow-up-ledger-notion",
+    "name": "Open House Follow-Up Ledger — Notion Blueprint: 14-Day Cadence, Has-Agent Flag & Overdue List",
+    "price_usd": 12,
+    "pain_point": "Open-house sign-in sheets go cold: no next-touch date, no has-agent flag, no consent guardrail, so follow-up happens late or never.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/nahgg"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/q758T"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/098cbd0bf4"
+      }
+    ]
   }
 ]
