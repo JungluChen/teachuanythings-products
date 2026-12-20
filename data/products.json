@@ -1015,5 +1015,22 @@
     "url": "https://ko-fi.com/s/d8a991abbd"
    }
   ]
+ },
+ {
+  "slug": "tip-pool-splitter",
+  "name": "Tip Pool Splitter — Split Tonight's Tips by Hours or Role Points, Exact to the Cent (Offline Tool)",
+  "price_usd": 9,
+  "pain_point": "Restaurant, cafe and bar teams argue at close because tip-pool splits by hours vs role points are done by hand and shares don't add up to the pool. This offline tool splits by points x hours, hours only, or evenly (optional FOH/BOH split first), exact to the cent, with a printable settlement sheet and payroll CSV.",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/31mdO"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/8168464eb8"
+   }
+  ]
  }
 ]

@@ -28,6 +28,7 @@ Small ready-to-use digital tools, Notion blueprint templates and original intera
 - [Booth Rent Verdict — Can Your Chair Cover the Rent?](https://jungluchen.github.io/teachuanythings-products/products/booth-rent-verdict/): Booth Rent Verdict is a ready-to-use digital tool, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
 - [Course Launch Break-Even — How Many Students Before You Earn?](https://jungluchen.github.io/teachuanythings-products/products/course-launch-break-even/): Course Launch Break-Even is a ready-to-use digital tool, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 - [Expiry Rescue — FEFO Waste Forecaster for Small Shops & Cafés (Offline Tool)](https://jungluchen.github.io/teachuanythings-products/products/expiry-rescue-fefo-forecaster/): Expiry Rescue is a ready-to-use digital tool, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
+- [Tip Pool Splitter — Split Tonight's Tips by Hours or Role Points, Exact to the Cent (Offline Tool)](https://jungluchen.github.io/teachuanythings-products/products/tip-pool-splitter/): Tip Pool Splitter is a ready-to-use digital tool, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 
 ## Notion Templates (Notion 模板)
 
