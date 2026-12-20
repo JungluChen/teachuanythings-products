@@ -1256,5 +1256,22 @@
     "url": "https://ko-fi.com/s/d6d462a592"
    }
   ]
+ },
+ {
+  "slug": "client-close-ledger-notion",
+  "name": "Client Close Ledger — Notion Blueprint for Bookkeepers",
+  "price_usd": 15,
+  "pain_point": "Month-end close stalls waiting for client documents that arrive late, arrive wrong, or never arrive — while every client targets the same close day and one unanswered question blocks the lock. Competing bookkeeper close templates run US$24–39. This single-purpose Notion blueprint (build guide + CSV seed data, free plan) puts every client close on one board: staggered target close days, a day-1 request / day-5 chase / day-6+ escalation rhythm with a late track, wrong-file send-back flags, reconciliation differences that must hit zero, open questions as one list with amounts, and a DO NOT LOCK gate while documents are missing, questions unanswered or any rec is off. Copy-ready chase and delivery messages included; titles/summaries in Japanese, Korean, Traditional Chinese, Spanish and German. Honest limits: blueprint + CSV, not a one-click duplicate; it tracks the close process, does not connect to QuickBooks/Xero/banks, and is not accounting or tax advice.",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/aSHGy"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/42d88fe095"
+   }
+  ]
  }
 ]

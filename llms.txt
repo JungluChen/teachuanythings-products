@@ -55,6 +55,7 @@ Small ready-to-use digital tools, Notion blueprint templates and original intera
 - [Repair Bench Ledger — Notion Blueprint for Repair Shops](https://jungluchen.github.io/teachuanythings-products/products/repair-bench-ledger-notion/): Repair Bench Ledger is a Notion blueprint template, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 - [Equipment Rental Return Ledger — Notion Blueprint for Small Rental Businesses](https://jungluchen.github.io/teachuanythings-products/products/equipment-rental-return-ledger-notion/): Equipment Rental Return Ledger is a Notion blueprint template, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
 - [Punch List Closeout Ledger — Notion Blueprint for Small Contractors & Remodelers](https://jungluchen.github.io/teachuanythings-products/products/punch-list-closeout-ledger-notion/): Punch List Closeout Ledger is a Notion blueprint template, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
+- [Client Close Ledger — Notion Blueprint for Bookkeepers](https://jungluchen.github.io/teachuanythings-products/products/client-close-ledger-notion/): Client Close Ledger is a Notion blueprint template, delivered as an instant digital download for US$15. Includes a step-by-step tutorial.
 
 ## Taiwan Exam Drills (台灣教材)
 
