@@ -1120,5 +1120,22 @@
     "url": "https://ko-fi.com/s/556fcc5f9a"
    }
   ]
+ },
+ {
+  "slug": "ap-chemistry-drill",
+  "name": "AP® Chemistry Drill — 90 Original Questions, Offline",
+  "price_usd": 15,
+  "pain_point": "AP Chemistry students face 60 multiple-choice questions in 90 minutes across 9 units, but the big question banks are subscriptions that expire: UWorld AP Chemistry practice tests start at $39 and Albert is about $79 per subject (checked 2026-12-20). This is a finishable offline drill file you own: 90 original questions (10 per unit, all 9 units) with worked explanations, unit practice with instant grading, a 60-question / 90-minute timed mock, a wrong-question notebook, progress stats and a concept quick card, plus a free 18-question trial. Honest limits: multiple-choice only, no FRQ grading, all questions original and not official; pair with free official practice from AP Classroom, AP Central and Khan Academy.",
+  "type": "exam-question-bank",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/08Wq3"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/3c3d83e28e"
+   }
+  ]
  }
 ]
