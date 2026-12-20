@@ -994,5 +994,26 @@
     "url": "https://ko-fi.com/s/fbcdc06360"
    }
   ]
+ },
+ {
+  "slug": "ib-math-ai-drill",
+  "name": "IB Math AI (HL & SL) — 80 Original Questions, Timed Mock & Wrong-Question Notebook",
+  "price_usd": 15,
+  "pain_point": "IB Math AI 的財務數學、建模、統計（chi-square、t-test）與微積分需要可完成、附詳解與錯題本的原創練習；主場題庫 Revision Village 一科 US$249、Save My Exams 年費 £60–120。",
+  "type": "exam-question-bank",
+  "links": [
+   {
+    "platform": "Gumroad",
+    "url": "https://jungluchan.gumroad.com/l/ucukgb"
+   },
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/eJx9l"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/d8a991abbd"
+   }
+  ]
  }
 ]
