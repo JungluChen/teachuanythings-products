@@ -1052,5 +1052,22 @@
     "url": "https://ko-fi.com/s/8168464eb8"
    }
   ]
+ },
+ {
+  "slug": "service-due-ledger-notion",
+  "name": "Service Due Ledger — Notion Blueprint for Cafés & Small Kitchens",
+  "price_usd": 12,
+  "pain_point": "Cafés and small kitchens keep equipment service — espresso descale, water filter, fridge coils, dishwasher, extraction hood — in one person's memory, so preventive jobs slip until a Saturday breakdown. This Notion blueprint links Equipment, Service Tasks, Service Log and Vendors, calculates next due from last done + interval, flags OVERDUE / BOOK NOW, watches warranty expiry at 90 days, and logs breakdown cost and downtime against preventive spend.",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/R3JWF"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/6f1b17225e"
+   }
+  ]
  }
 ]
