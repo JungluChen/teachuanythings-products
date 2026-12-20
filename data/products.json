@@ -1540,5 +1540,22 @@
     "url": "https://ko-fi.com/s/eb49145c1e"
    }
   ]
+ },
+ {
+  "slug": "ap-computer-science-a-drill",
+  "name": "Guide to AP® Computer Science A — 100 Original Questions, Offline (ZIP)",
+  "price_usd": 14,
+  "pain_point": "AP CSA was rebuilt into four units in 2025-26, so older ten-unit prep no longer matches the exam; big platforms charge US$79 per subject or per year. 100 original Java questions weighted 20/30/15/35 like Section I, instant grading, timed mock, wrong-question notebook, offline.",
+  "type": "exam-question-bank",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/BlKIL"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/a93e1f7f12"
+   }
+  ]
  }
 ]
