@@ -977,5 +977,22 @@
     "url": "https://ko-fi.com/s/db09162334"
    }
   ]
+ },
+ {
+  "slug": "saas-seat-waste-ledger-notion",
+  "name": "SaaS Seat Waste Ledger — Notion Blueprint for Small Teams",
+  "price_usd": 9,
+  "pain_point": "小團隊付費席位多於實際使用席位，舊工具與試用轉付費在續約日才被發現，年費方案還常需提前 14–45 天通知取消。",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/xKOSs"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/fbcdc06360"
+   }
+  ]
  }
 ]
