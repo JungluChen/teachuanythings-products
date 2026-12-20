@@ -1205,5 +1205,22 @@
     "url": "https://ko-fi.com/s/f6a524f0af"
    }
   ]
+ },
+ {
+  "slug": "punch-list-closeout-ledger-notion",
+  "name": "Punch List Closeout Ledger — Notion Blueprint for Small Contractors & Remodelers",
+  "price_usd": 12,
+  "pain_point": "小承包商工程收尾的缺失項目散落在訊息串：沒負責人、沒照片、沒驗收狀態，尾款被卡住還引發爭議。",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/APODY"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/cf16d378e2"
+   }
+  ]
  }
 ]
