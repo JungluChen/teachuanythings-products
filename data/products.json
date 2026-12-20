@@ -1294,5 +1294,22 @@
     "url": "https://shopee.tw/product/56512833/45923440002/"
    }
   ]
+ },
+ {
+  "slug": "wedding-package-profit-guard",
+  "name": "Wedding Package Profit Guard — Price the Invisible Hours Before You Quote (Offline Tool)",
+  "price_usd": 13,
+  "pain_point": "Wedding photographers price the coverage day and give away the invisible hours: culling and editing hundreds of images, admin, the engagement session, album design and travel, plus the second shooter and album wholesale. An 8-hour wedding is really about 31 hours of work, so a $2,800 quote can quietly pay $61 an hour and a 10% discount drops it to $52. This offline tool totals the real hours, true cost, floor price and a suggested price at your target margin after payment fees, checks any quote or discount against your effective hourly rate, and prices add-ons (extra hour including its editing, second shooter, engagement session, album) at the same margin. One HTML file, tutorial and three worked samples included; no spreadsheet, no subscription.",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/kCpWG"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/8d81199f44"
+   }
+  ]
  }
 ]
