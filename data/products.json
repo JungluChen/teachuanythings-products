@@ -1362,5 +1362,22 @@
     "url": "https://ko-fi.com/s/2234bd7cb4"
    }
   ]
+ },
+ {
+  "slug": "color-formula-ledger-notion",
+  "name": "Color Formula Ledger — Notion Blueprint for Hair Colorists",
+  "price_usd": 12,
+  "pain_point": "Solo colorists and booth renters keep color formulas on index cards or in memory, so '6N, 20 vol' cannot be repeated six weeks later and patch-test records per product line are scattered. This US$12 Notion build blueprint + CSV seed data records every visit's exact formula by zone (brand + line, gram weights, developer volume, ratio, processing minutes), a patch-test record where blank reads NO RECORD and declined/reaction reads STOP, an INCOMPLETE flag for formulas missing grams or a next-time adjustment, and a rebook queue from each client's own interval. Honest limits: blueprint + CSV, not a one-click duplicate; about 35 minutes to build once on the free Notion plan; record-keeping only, not medical or legal advice — follow product directions and local rules.",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/zK4Y7"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/8e1914a275"
+   }
+  ]
  }
 ]
