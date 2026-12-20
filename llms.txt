@@ -64,6 +64,7 @@ Small ready-to-use digital tools, Notion blueprint templates and original intera
 - [金融科技力知識檢定互動題庫](https://jungluchen.github.io/teachuanythings-products/products/fintech-cert-interactive/): 金融科技力知識檢定互動題庫：原創模擬互動題庫，即時批改、計時模考與錯題本，離線檔案下載，NT$349（US$12）。非官方教材。
 - [高普考共同科目｜法學知識與英文＋國文測驗 原創情境模擬題庫（離線互動版，72 題）](https://jungluchen.github.io/teachuanythings-products/products/civil-service-common-subjects-drill/): 高普考共同科目｜法學知識與英文＋國文測驗 原創情境模擬題庫（離線互動版，72 題）：原創模擬互動題庫，即時批改、計時模考與錯題本，離線檔案下載，US$10。非官方教材。
 - [證券商業務員（初業）互動題庫 — 原創模擬 90 題｜即時批改・錯題本・計時模考・速查卡（離線 HTML）](https://jungluchen.github.io/teachuanythings-products/products/securities-salesperson-exam-drill/): 證券商業務員（初業）互動題庫：原創模擬互動題庫，即時批改、計時模考與錯題本，離線檔案下載，US$11。非官方教材。
+- [記帳士四科專業科目｜原創情境模擬題庫 90 題（離線互動版）](https://jungluchen.github.io/teachuanythings-products/products/bookkeeper-exam-drill/): 記帳士四科專業科目｜原創情境模擬題庫 90 題（離線互動版）：原創模擬互動題庫，即時批改、計時模考與錯題本，離線檔案下載，US$15。非官方教材。
 
 ## AP / IB / SAT Drills (全球教材)
 
