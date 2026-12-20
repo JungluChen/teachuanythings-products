@@ -1608,5 +1608,22 @@
     "url": "https://ko-fi.com/s/8f01be548a"
    }
   ]
+ },
+ {
+  "slug": "wash-quote-guard",
+  "name": "Wash Quote Guard — Pressure Washing Quote Calculator (Offline, No Spreadsheet)",
+  "price_usd": 9,
+  "pain_point": "Pressure-washing operators quote a copied per-square-foot rate, then drive time, setup, dwell time, chemicals and equipment wear eat the job. Wash Quote Guard prices from your production rate and real costs, gives a SAFE / THIN / LOSS verdict on your gut quote, prices the bundle add-on while the rig is already set up, and writes the customer quote text. Offline HTML, tutorial included.",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/QD3MX"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/c3f0ce26dc"
+   }
+  ]
  }
 ]
