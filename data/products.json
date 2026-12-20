@@ -1137,5 +1137,22 @@
     "url": "https://ko-fi.com/s/3c3d83e28e"
    }
   ]
+ },
+ {
+  "slug": "free-shipping-threshold-guard",
+  "name": "Free Shipping Threshold Guard — Set the Number From Your Real Orders (Offline Tool)",
+  "price_usd": 9,
+  "pain_point": "Shopify, Etsy and WooCommerce sellers copy a round free-shipping threshold like $75 without checking their own orders: shoppers who already clear it get shipping free for nothing, and thresholds below break-even lose money on every stretched basket. This offline tool takes 50-200 real order subtotals, shows AOV/median/75th percentile, computes the break-even threshold, and judges candidate numbers by free riders, stretch-band shoppers, promo-code stacking, return-shipping reserve and net dollars per month vs today — including the honest answer when no threshold pays on stretch alone.",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/gl6vf"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/afd8250dc3"
+   }
+  ]
  }
 ]
