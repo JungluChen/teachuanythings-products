@@ -38,6 +38,7 @@ Small ready-to-use digital tools, Notion blueprint templates and original intera
 - [Plate Profit Guard — 3D Print Batch Quote Calculator (Offline Tool)](https://jungluchen.github.io/teachuanythings-products/products/plate-profit-guard/): Plate Profit Guard is a ready-to-use digital tool, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 - [Overtime or Hire? Crossover Calculator — Know the Weekly Hours Where Hiring Wins](https://jungluchen.github.io/teachuanythings-products/products/overtime-or-hire-crossover/): Overtime or Hire? Crossover Calculator is a ready-to-use digital tool, delivered as an instant digital download for US$10. Includes a step-by-step tutorial.
 - [Discount Stack Guard — Stacked Discount Margin Calculator for Shopify & Online Sellers](https://jungluchen.github.io/teachuanythings-products/products/discount-stack-guard/): Discount Stack Guard is a ready-to-use digital tool, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
+- [Haul Quote Guard — Junk Removal Quote Calculator (Offline)](https://jungluchen.github.io/teachuanythings-products/products/haul-quote-guard/): Haul Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
 
 ## Notion Templates (Notion 模板)
 

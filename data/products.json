@@ -1557,5 +1557,22 @@
     "url": "https://ko-fi.com/s/a93e1f7f12"
    }
   ]
+ },
+ {
+  "slug": "haul-quote-guard",
+  "name": "Haul Quote Guard — Junk Removal Quote Calculator (Offline)",
+  "price_usd": 12,
+  "pain_point": "Junk-removal operators quote by gut, then dump tipping fees, heavy material weight and payload-limit second trips eat the margin. Price from load volume, material density, dump fee with visit minimum, crew, drive and access — with a SAFE/THIN/LOSS verdict, ±25% weight quote range and a printable price ladder. Offline HTML, tutorial included.",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/6b7Ea"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/4bbd4d29b1"
+   }
+  ]
  }
 ]
