@@ -1468,5 +1468,22 @@
         "url": "https://ko-fi.com/s/1429cea1f1"
       }
     ]
+  },
+  {
+    "slug": "callback-warranty-ledger-notion",
+    "name": "Callback & Warranty Ledger — Notion Blueprint for Trades & Service Businesses",
+    "price_usd": 12,
+    "pain_point": "A callback is a job you already got paid for, done a second time. Handled by phone and memory it disappears — and you keep selling the job type that keeps coming back. This Notion blueprint ties every return visit to its original job: cause (workmanship / part failed / expectation / declined repair), true cost rolled up, warranty state Covered / Expiring ≤30d / Expired, and a 30-day / 11-month / annual follow-up queue gated on customer-confirmed satisfaction. Blueprint + CSV seed data, honestly not one-click.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/E0mL8"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/c1e8e284c2"
+      }
+    ]
   }
 ]
