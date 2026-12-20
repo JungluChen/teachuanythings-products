@@ -1523,5 +1523,22 @@
     "url": "https://ko-fi.com/s/65b54b5c6f"
    }
   ]
+ },
+ {
+  "slug": "permit-gate-ledger-notion",
+  "name": "Permit Gate Ledger — Notion Blueprint for Food Trucks & Mobile Vendors",
+  "price_usd": 14,
+  "pain_point": "餐車的衛生許可、消防、排油煙滅火、保險各自不同週期到期，一張過期就可能被勒令停業；守門清單自動分級 30/60/90 天並加總未來 90 天規費。",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/VgNZB"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/eb49145c1e"
+   }
+  ]
  }
 ]
