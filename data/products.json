@@ -2297,5 +2297,22 @@
         "url": "https://ko-fi.com/s/5e25513786"
       }
     ]
+  },
+  {
+    "slug": "marina-slip-ledger-notion",
+    "name": "Marina Slip Ledger — Notion Blueprint for Small Marinas & Yacht Clubs — Insurance Expiry, Slip Balances & Waitlist Fit (Blueprint + CSV)",
+    "price_usd": 12,
+    "pain_point": "Small marinas and yacht clubs track slips on a dock map, insurance certificates in a filing cabinet and balances in a spreadsheet: certificates expire unnoticed, the first waitlist boat often does not fit the freed slip, and December electric goes uncollected. This Notion blueprint + CSV seed data links slips, boats, monthly slip bills and the waitlist with copy-paste formulas flagging insurance/registration expiring within 30 days or expired, unsigned contracts and missing emergency contacts, owner balances (slip fee + electric/extras − paid), and vacant-slip waitlist fit by LOA, beam and power. US$12 one-time, free Notion plan; honest label: blueprint + CSV, not a one-click duplicate; record-keeping only, no bookings, payments or legal/insurance advice.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/HnF6w"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/fee354e314"
+      }
+    ]
   }
 ]
