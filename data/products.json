@@ -1798,5 +1798,26 @@
     "url": "https://ko-fi.com/s/485d0bf568"
    }
   ]
+ },
+ {
+  "slug": "recurring-clean-ledger-notion",
+  "name": "Recurring Clean Ledger — Notion Blueprint for Solo House Cleaners (ZIP)",
+  "price_usd": 12,
+  "pain_point": "一人居家清潔靠定期客戶吃飯，但週期、跳過改期、入室狀態與未收款散在訊息和記憶裡，漏掉一次隔週時段就少一整趟收入。這份 US$12 Notion 建置藍圖（附 CSV 種子、非一鍵複製）把每戶的下次到期日、未付餘額與週日確認清單放上同一個看板，且只記入室狀態、絕不存門鎖密碼。",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Gumroad",
+    "url": "https://jungluchan.gumroad.com/l/tndlg"
+   },
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/vlhsz"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/5da4c6553b"
+   }
+  ]
  }
 ]
