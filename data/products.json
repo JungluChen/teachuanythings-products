@@ -2369,5 +2369,22 @@
         "url": "https://ko-fi.com/s/979e483714"
       }
     ]
+  },
+  {
+    "slug": "act-english-drill",
+    "name": "ACT English Drill — 90 Original Editing Questions with Explanations (Offline, One-Time US$13)",
+    "price_usd": 13,
+    "pain_point": "Grammar is only about 40% of Enhanced ACT English; transitions, concision and organization carry the rest, yet most drills still train rules alone. This offline drill covers all three reporting categories in 90 original questions with explanations, a 50-question/35-minute timed mock, a wrong-answer book and a quick-reference card. US$13 one-time, unofficial original practice, free 12-question trial included.",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/6thrP"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/ec4dba4247"
+      }
+    ]
   }
 ]
