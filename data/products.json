@@ -2051,5 +2051,22 @@
     "url": "https://ko-fi.com/s/799c572945"
    }
   ]
+ },
+ {
+  "slug": "ib-economics-drill",
+  "name": "Guide to IB Economics — 100 Original Questions, Offline (ZIP)",
+  "price_usd": 14,
+  "pain_point": "IB Economics students lose marks on unlabelled diagrams never referenced in the answer, evaluation that lists pros and cons without weighing them, and misread command terms, while single-subject revision platforms charge US$99-249. This US$14 buy-once offline drill gives 100 original questions in five units of 20 (demand/supply/elasticity; market failure and market structures; output, unemployment and inflation; macroeconomic policy and inequality; global economy and development) with instant grading, worked explanations, a 40-question timed mock, a wrong-question notebook and a diagram/evaluation quick card. Honestly labelled: original questions only, no official past-paper material, and it does not write or grade the Internal Assessment.",
+  "type": "exam-question-bank",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/e7tvz"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/c556423751"
+   }
+  ]
  }
 ]
