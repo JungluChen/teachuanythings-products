@@ -2386,5 +2386,22 @@
         "url": "https://ko-fi.com/s/ec4dba4247"
       }
     ]
+  },
+  {
+    "slug": "pane-quote-guard",
+    "name": "Pane Quote Guard — Window Cleaning Pricing Calculator (Offline, No Spreadsheet)",
+    "price_usd": 9,
+    "pain_point": "Window cleaners quoting by the window or by gut feel donate French/grid panes, second-story time, screens, tracks and hard-water treatment. This one-file offline calculator prices by the pane with an upper-floor surcharge, inside-&-out multiplier, priced extras, a minimum-visit guard, plan pricing with annual value, and an effective $/hour check. US$9 one-time, no spreadsheet, no subscription.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/zjPHv"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/ddad82be37"
+      }
+    ]
   }
 ]
