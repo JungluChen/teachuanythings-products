@@ -1819,5 +1819,26 @@
     "url": "https://ko-fi.com/s/5da4c6553b"
    }
   ]
+ },
+ {
+  "slug": "ap-physics-c-drill",
+  "name": "Guide to AP® Physics C — 100 Original Questions, Offline (ZIP)",
+  "price_usd": 14,
+  "pain_point": "Physics C 是大題庫跳過的科目：UWorld 的 AP 題庫 US$39 起卻不涵蓋 Physics C，Albert 每科 US$79，Fiveable US$79/年。這份 US$14 離線題庫把 Mechanics 與 E&M 合在一包：100 題原創微積分物理選擇題、逐題詳解、May 2027 新制 42 題/85 分鐘計時模考與錯題本，買斷不用續訂。",
+  "type": "exam-question-bank",
+  "links": [
+   {
+    "platform": "Gumroad",
+    "url": "https://jungluchan.gumroad.com/l/mqqwh"
+   },
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/EwYoj"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/2e87602710"
+   }
+  ]
  }
 ]
