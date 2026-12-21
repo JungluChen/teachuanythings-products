@@ -2454,5 +2454,22 @@
         "url": "https://ko-fi.com/s/582cac9726"
       }
     ]
+  },
+  {
+    "slug": "turnover-ledger-notion",
+    "name": "Turnover Ledger — Notion Blueprint for Short-Term Rental Hosts",
+    "price_usd": 13,
+    "pain_point": "The turnover is where short-term rentals break: a same-day flip with a 5-hour window, a cleaner never assigned, supplies below par at 11 p.m., damage photographed but never filed before the claim window closes. Turnover Ledger is a Notion build blueprint + CSV seed data (honest label: not a one-click duplicate link) with five linked databases — properties, turnovers with same-day-window and photo-proof gates, cleaners with a pay-run rollup, par-level restock list, and a damage claim clock. Turnover only, no bloated host OS, no calendar-sync automation to break. Free Notion plan is enough, US$13 one-time.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/bUR9C"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/e62acc63b1"
+      }
+    ]
   }
 ]
