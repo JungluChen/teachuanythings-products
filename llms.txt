@@ -51,6 +51,7 @@ Small ready-to-use digital tools, Notion blueprint templates and original intera
 - [Gutter Quote Guard — Gutter Cleaning Pricing Calculator (Offline, No Spreadsheet)](https://jungluchen.github.io/teachuanythings-products/products/gutter-quote-guard/): Gutter Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 - [Tree Removal Quote Guard — Per-Tree Pricing Calculator (Offline, No Spreadsheet)](https://jungluchen.github.io/teachuanythings-products/products/tree-removal-quote-guard/): Tree Removal Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
 - [Detail Quote Guard — Mobile Detailing Pricing Calculator (Offline, No Spreadsheet)](https://jungluchen.github.io/teachuanythings-products/products/detail-quote-guard/): Detail Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
+- [Junk Load Guard — Junk Removal Pricing Calculator (Offline, No Spreadsheet)](https://jungluchen.github.io/teachuanythings-products/products/junk-load-guard/): Junk Load Guard is a ready-to-use digital tool, delivered as an instant digital download for US$11. Includes a step-by-step tutorial.
 
 ## Notion Templates (Notion 模板)
 
