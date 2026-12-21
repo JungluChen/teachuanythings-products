@@ -2034,5 +2034,22 @@
     "url": "https://ko-fi.com/s/7b6e91e703"
    }
   ]
+ },
+ {
+  "slug": "gallery-delivery-ledger-notion",
+  "name": "Gallery Delivery Ledger — Notion Blueprint for Photographers",
+  "price_usd": 11,
+  "pain_point": "Delivery, not booking, is where photographers lose referrals: every shoot creates sneak-peek and full-gallery promises, an open balance, an expiring gallery link, cards that must not be formatted before two verified copies, and vendor shares that need client permission. Gallery Delivery Ledger is a US$11 Notion build blueprint (Markdown + CSV seeds) that keeps all of it in one queue with five gates — backup, promise, balance, expiry and permission — plus a tutorial and 10 client message templates. Honestly labelled: a blueprint to build in about 20 minutes, not a one-click duplicate link.",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/klGTL"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/799c572945"
+   }
+  ]
  }
 ]
