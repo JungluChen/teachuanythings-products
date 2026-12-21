@@ -1680,5 +1680,22 @@
     "url": "https://ko-fi.com/s/71a0545aae"
    }
   ]
+ },
+ {
+  "slug": "mobile-notary-signing-ledger-notion",
+  "name": "Mobile Notary Signing Ledger — Notion Blueprint for Signings, Mileage, Payments & Renewal Dates",
+  "price_usd": 12,
+  "pain_point": "Mobile notaries lose money to unchased unpaid invoices and commission/bond/E&O expiries discovered after bookings are taken; one dashboard gates both.",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/Mhy4v"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/42b2e187fc"
+   }
+  ]
  }
 ]
