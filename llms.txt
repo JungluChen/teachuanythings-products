@@ -41,6 +41,7 @@ Small ready-to-use digital tools, Notion blueprint templates and original intera
 - [Haul Quote Guard — Junk Removal Quote Calculator (Offline)](https://jungluchen.github.io/teachuanythings-products/products/haul-quote-guard/): Haul Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
 - [Wash Quote Guard — Pressure Washing Quote Calculator (Offline, No Spreadsheet)](https://jungluchen.github.io/teachuanythings-products/products/wash-quote-guard/): Wash Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 - [After-Hours Callout Guard — Emergency Visit Pricing Calculator for Trades (Offline)](https://jungluchen.github.io/teachuanythings-products/products/after-hours-callout-guard/): After-Hours Callout Guard is a ready-to-use digital tool, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
+- [Move Quote Guard — Local Moving Quote Calculator (Offline, No Spreadsheet)](https://jungluchen.github.io/teachuanythings-products/products/move-quote-guard/): Move Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
 
 ## Notion Templates (Notion 模板)
 
