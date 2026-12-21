@@ -2246,5 +2246,22 @@
     "url": "https://ko-fi.com/s/aed60941da"
    }
   ]
+ },
+ {
+  "slug": "barn-board-ledger-notion",
+  "name": "Barn Board Ledger — Notion Blueprint for Horse Boarding Barns — Care Due Dates, Coggins Watch & Board Balances (Blueprint + CSV)",
+  "price_usd": 11,
+  "pain_point": "Small boarding barns run on a whiteboard and text threads: whose farrier visit was last Tuesday, which Coggins expires before the January haul-out, who still owes December extras. This Notion blueprint + CSV seed keeps vet/farrier/deworm dates flagged OVERDUE or due within 14 days, Coggins EXPIRING 30d / EXPIRED per horse, board + extras − paid rolled up per owner, and missing emergency contacts or unsigned contracts gated early. US$11 one-time, free Notion plan; honest label: blueprint + CSV, not a one-click duplicate link; record-keeping only, not veterinary advice.",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/o28Hn"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/3467f90827"
+   }
+  ]
  }
 ]
