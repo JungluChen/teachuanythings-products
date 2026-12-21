@@ -44,6 +44,7 @@ Small ready-to-use digital tools, Notion blueprint templates and original intera
 - [Move Quote Guard — Local Moving Quote Calculator (Offline, No Spreadsheet)](https://jungluchen.github.io/teachuanythings-products/products/move-quote-guard/): Move Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
 - [Print Quote Guard — 3D Print Pricing Calculator (Offline, No Spreadsheet)](https://jungluchen.github.io/teachuanythings-products/products/print-quote-guard/): Print Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 - [Laser Quote Guard — Laser Engraving Pricing Calculator (Offline, No Spreadsheet)](https://jungluchen.github.io/teachuanythings-products/products/laser-quote-guard/): Laser Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$10. Includes a step-by-step tutorial.
+- [Holiday Light Quote Guard — Christmas Light Installation Pricing Calculator (Offline, No Spreadsheet)](https://jungluchen.github.io/teachuanythings-products/products/holiday-light-quote-guard/): Holiday Light Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 
 ## Notion Templates (Notion 模板)
 
