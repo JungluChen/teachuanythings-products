@@ -85,6 +85,7 @@ Small ready-to-use digital tools, Notion blueprint templates and original intera
 - [Translator Rate Ledger — Notion Blueprint for Freelance Translators (ZIP)](https://jungluchen.github.io/teachuanythings-products/products/translator-rate-ledger-notion/): Translator Rate Ledger is a Notion blueprint template, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
 - [Commission Slot Ledger — Notion Blueprint for Illustrators — Queue, Deposits, Revisions & Usage Rights (Blueprint + CSV)](https://jungluchen.github.io/teachuanythings-products/products/commission-slot-ledger-notion/): Commission Slot Ledger is a Notion blueprint template, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 - [Gallery Delivery Ledger — Notion Blueprint for Photographers](https://jungluchen.github.io/teachuanythings-products/products/gallery-delivery-ledger-notion/): Gallery Delivery Ledger is a Notion blueprint template, delivered as an instant digital download for US$11. Includes a step-by-step tutorial.
+- [Hive Inspection Ledger — Notion Blueprint for Beekeepers — Inspections, Mite Counts, Treatment Removal & Harvest (Blueprint + CSV)](https://jungluchen.github.io/teachuanythings-products/products/hive-inspection-ledger-notion/): Hive Inspection Ledger is a Notion blueprint template, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 
 ## Taiwan Exam Drills (台灣教材)
 
