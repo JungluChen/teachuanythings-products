@@ -1945,5 +1945,22 @@
         "url": "https://ko-fi.com/s/6c72a326f4"
       }
     ]
+  },
+  {
+    "slug": "ib-biology-drill",
+    "name": "Guide to IB Biology — 100 Original Questions, Offline (ZIP)",
+    "price_usd": 14,
+    "pain_point": "IB Biology single-subject question banks commonly cost US$99-249. This US$14 buy-once offline ZIP has 100 original multiple-choice questions in five units of 20 (cells and molecular biology, genetics and inheritance, ecology and evolution, plant and animal physiology, human physiology and health) with instant grading, worked explanations, a timed mock (40 questions / 60 minutes), a wrong-question notebook and a free 20-question trial. Honest limits: multiple-choice only, no official IB past-paper material, and it does not write or grade your Internal Assessment.",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/cIPCN"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/640fd2e62f"
+      }
+    ]
   }
 ]
