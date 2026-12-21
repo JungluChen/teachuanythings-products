@@ -2314,5 +2314,26 @@
         "url": "https://ko-fi.com/s/fee354e314"
       }
     ]
+  },
+  {
+    "slug": "gsat-math-b-drill",
+    "name": "學測數學B互動題庫｜圓錐曲線・比例成長・條件機率 原創模擬 90 題（離線 HTML）",
+    "price_usd": 10,
+    "pain_point": "數B不是比較簡單的數A：圓錐曲線、平面比例、e與自然對數、條件機率與貝氏定理都是數B專屬考點，拿數A題本練會練錯範圍；紙本模擬考對完答案只知道錯哪題。90 題原創模擬（六單元各 15 題：數與式・直線與圓、多項式・指數對數、數列級數・排列組合機率、數據分析・三角比與週期、平面向量・比例・成長模型、空間坐標・圓錐曲線・矩陣）、即時批改逐題計算詳解（答案程式驗算）、20 題計時模考、錯題本、速查卡，離線 HTML 一次買斷 US$10（約 NT$299），附 12 題免費試讀。非官方原創模擬，非歷屆試題，未經大考中心審定；不含多選、選填與混合題批改。",
+    "type": "exam-question-bank",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/4ziZt"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/e1c7ccbf00"
+      },
+      {
+        "platform": "Shopee",
+        "url": "https://shopee.tw/product/56512833/47423471677"
+      }
+    ]
   }
 ]
