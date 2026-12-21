@@ -2335,5 +2335,22 @@
         "url": "https://shopee.tw/product/56512833/47423471677"
       }
     ]
+  },
+  {
+    "slug": "lawn-mow-quote-guard",
+    "name": "Lawn Mow Quote Guard — Price the Yard by Time, Drive and Minimum (Offline, No Spreadsheet)",
+    "price_usd": 11,
+    "pain_point": "Two 8,000 sq ft yards can take wildly different time: narrow gate, slope, beds, bagging and a 20-minute detour off route. Pricing by size or the neighbour's number wins exactly the yards that lose money. This offline tool prices weekly, every-other-week and one-time/overgrown visits from your own minutes, loaded $/man-hour and minimum visit charge, with a season/monthly plan, a counter-offer SAFE/THIN/LOSS check, a drive-share warning, copy-ready quote text and a CSV quote log. US$11 one-time, no spreadsheet, no subscription.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/9ZCxW"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/1fd3b5313c"
+      }
+    ]
   }
 ]
