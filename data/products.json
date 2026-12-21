@@ -1861,5 +1861,26 @@
     "url": "https://ko-fi.com/s/23b06af4ac"
    }
   ]
+ },
+ {
+  "slug": "pool-route-ledger-notion",
+  "name": "Pool Route Ledger — Notion Blueprint for Solo Pool Techs (ZIP)",
+  "price_usd": 12,
+  "pain_point": "個人泳池維護技師的路線在四個地方各記一份：紙本路線表、水質讀數靠記憶、設備問題埋在簡訊、未收款另一個清單；水變綠時拿不出上週讀數與趨勢。這份 US$12 Notion 建置藍圖（附 CSV 種子、非一鍵複製）把路線順序、FC/TC/pH/CC 讀數與目標旗標、過濾器壓力到期、未收餘額與維修報價待核准放在同一個看板，不含藥劑劑量計算。",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Gumroad",
+    "url": "https://jungluchan.gumroad.com/l/ramzete"
+   },
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/x1Y8G"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/47cda06204"
+   }
+  ]
  }
 ]
