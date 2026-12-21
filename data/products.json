@@ -2352,5 +2352,22 @@
         "url": "https://ko-fi.com/s/1fd3b5313c"
       }
     ]
+  },
+  {
+    "slug": "market-stall-ledger-notion",
+    "name": "Market Stall Ledger — Notion Blueprint for Farmers-Market & Craft Vendors — Net per Market Day, Permit Expiry & Application Deadlines (Blueprint + CSV)",
+    "price_usd": 9,
+    "pain_point": "Gross sales hide what a market day really netted. This Notion blueprint + CSV shows net per market day after booth and card fees, sell-through and waste, permit/insurance expiry gates and application deadlines in one page. US$9 one-time, blueprint + CSV (not a one-click duplicate), free Notion plan.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/8uWOF"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/979e483714"
+      }
+    ]
   }
 ]

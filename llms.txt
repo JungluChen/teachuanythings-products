@@ -95,6 +95,7 @@ Small ready-to-use digital tools, Notion blueprint templates and original intera
 - [Kiln Queue & Pickup Ledger — Notion Blueprint for Community Pottery Studios](https://jungluchen.github.io/teachuanythings-products/products/kiln-queue-pickup-ledger-notion/): Kiln Queue & Pickup Ledger is a Notion blueprint template, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
 - [Barn Board Ledger — Notion Blueprint for Horse Boarding Barns — Care Due Dates, Coggins Watch & Board Balances (Blueprint + CSV)](https://jungluchen.github.io/teachuanythings-products/products/barn-board-ledger-notion/): Barn Board Ledger is a Notion blueprint template, delivered as an instant digital download for US$11. Includes a step-by-step tutorial.
 - [Marina Slip Ledger — Notion Blueprint for Small Marinas & Yacht Clubs — Insurance Expiry, Slip Balances & Waitlist Fit (Blueprint + CSV)](https://jungluchen.github.io/teachuanythings-products/products/marina-slip-ledger-notion/): Marina Slip Ledger is a Notion blueprint template, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
+- [Market Stall Ledger — Notion Blueprint for Farmers-Market & Craft Vendors — Net per Market Day, Permit Expiry & Application Deadlines (Blueprint + CSV)](https://jungluchen.github.io/teachuanythings-products/products/market-stall-ledger-notion/): Market Stall Ledger is a Notion blueprint template, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 
 ## Taiwan Exam Drills (台灣教材)
 
