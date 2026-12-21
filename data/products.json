@@ -1625,5 +1625,22 @@
     "url": "https://ko-fi.com/s/c3f0ce26dc"
    }
   ]
+ },
+ {
+  "slug": "csa-share-ledger-notion",
+  "name": "CSA Share Ledger — Notion Blueprint for Small CSA Farms",
+  "price_usd": 11,
+  "pain_point": "Small CSA farms track holds, credits, part-payments and weekly pickup lists across text messages until packing morning becomes guesswork. CSA Share Ledger is a five-database Notion blueprint (Members, Shares, Pickups, Payments, Holds & Credits) with a Packing Morning dashboard, who-still-owes view, open-credit ledger and renewal flags. Blueprint + 5 CSV seed files + tutorial, honestly not a one-click duplicate.",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/TESMb"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/827ecb8f3f"
+   }
+  ]
  }
 ]
