@@ -2017,5 +2017,22 @@
     "url": "https://shopee.tw/product/56512833/27547274869"
    }
   ]
+ },
+ {
+  "slug": "snow-push-guard",
+  "name": "Snow Push Guard — Snow Removal Per-Push & Seasonal Pricing Calculator (Offline)",
+  "price_usd": 11,
+  "pain_point": "A per-driveway guess ignores snow depth (8 inches takes about 1.7x the time of 2 inches), travel between stops and de-icer — and a seasonal contract priced on a normal winter can lose money in a heavy one. Snow Push Guard is a US$11 offline HTML tool that prices each push from clearing time, depth tiers, burdened crew cost and melt, gives a SAFE / THIN / LOSS verdict on your gut price, and stress-tests the seasonal price against light, normal and heavy winters before you sign the bet.",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/h2EZL"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/7b6e91e703"
+   }
+  ]
  }
 ]
