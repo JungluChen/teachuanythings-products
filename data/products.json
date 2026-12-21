@@ -1979,5 +1979,22 @@
     "url": "https://ko-fi.com/s/113ed8e8b4"
    }
   ]
+ },
+ {
+  "slug": "commission-slot-ledger-notion",
+  "name": "Commission Slot Ledger — Notion Blueprint for Illustrators — Queue, Deposits, Revisions & Usage Rights (Blueprint + CSV)",
+  "price_usd": 9,
+  "pain_point": "Illustrators past ~10 commissions scroll old DMs to find who paid a deposit, who owes a balance, whose approval blocks the queue, how many revision rounds are left, and when usage rights expire. This US$9 Notion build blueprint (Markdown + CSV seeds, ZIP) sets up Commissions/Clients/Payments/Waitlist databases with copy-paste formulas and four gates: deposit gate (never sketch before the deposit lands), slot gate against your cap, revision-overage pricing, and a release gate that keeps final files back until the balance is zero. Honestly labelled blueprint, not a one-click duplicate link; works on Notion's free plan.",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/E3jOh"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/f352c3267b"
+   }
+  ]
  }
 ]
