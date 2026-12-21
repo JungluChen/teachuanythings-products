@@ -1697,5 +1697,22 @@
     "url": "https://ko-fi.com/s/42b2e187fc"
    }
   ]
+ },
+ {
+  "slug": "act-math-drill",
+  "name": "Guide to ACT Math — 100 Original Questions, Offline (ZIP)",
+  "price_usd": 14,
+  "pain_point": "Enhanced ACT Math is 45 questions in 50 minutes with no formula sheet; full courses cost $99-179 for limited access. This is a $14 one-time offline drill: 100 original questions, a 45Q/50min mock, worked explanations and a wrong-question notebook.",
+  "type": "exam-question-bank",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/Zxcjf"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/3ddcabfff4"
+   }
+  ]
  }
 ]
