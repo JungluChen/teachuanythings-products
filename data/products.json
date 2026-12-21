@@ -1840,5 +1840,26 @@
     "url": "https://ko-fi.com/s/2e87602710"
    }
   ]
+ },
+ {
+  "slug": "laser-quote-guard",
+  "name": "Laser Quote Guard — Laser Engraving Pricing Calculator (Offline, No Spreadsheet)",
+  "price_usd": 10,
+  "pain_point": "雷射雕刻賣家常用「每分鐘多少錢」或看別人標價來報價，卻漏算廢品重做、setup 分攤、手作分鐘、包裝與平台費：38 分鐘照片壓克力賣 $24.99 其實虧 $15.62。這份 US$10 離線單檔算出真實成本、損益兩平、扣費後目標毛利建議價、每雷射小時收益與數量階梯，還附可直接複製的客戶報價文。",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Gumroad",
+    "url": "https://jungluchan.gumroad.com/l/ckkzn"
+   },
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/GHuk3"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/23b06af4ac"
+   }
+  ]
  }
 ]
