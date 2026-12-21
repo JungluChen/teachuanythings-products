@@ -1882,5 +1882,26 @@
     "url": "https://ko-fi.com/s/47cda06204"
    }
   ]
+ },
+ {
+  "slug": "gsat-biology-drill",
+  "name": "學測生物互動題庫｜原創模擬 90 題 六大單元（離線 HTML）",
+  "price_usd": 10,
+  "pain_point": "學測生物是自然科裡觀念最雜的一科：細胞、遺傳、演化、生態、人體、植物全都要，紙本講義對完答案只知道錯哪題。這份 US$10（約 NT$299）離線題庫有 90 題原創模擬（六單元各 15 題，108 課綱必修生物）、即時批改與逐題詳解講清陷阱選項為什麼錯、24 題計時模考、錯題本與速查卡，附 12 題免費試讀。非官方原創模擬，非歷屆試題。",
+  "type": "exam-question-bank",
+  "links": [
+   {
+    "platform": "Gumroad",
+    "url": "https://jungluchan.gumroad.com/l/gbvxgk"
+   },
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/qBbrm"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/5ddf97d4d1"
+   }
+  ]
  }
 ]
