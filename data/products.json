@@ -2191,5 +2191,22 @@
     "url": "https://ko-fi.com/s/540041244d"
    }
   ]
+ },
+ {
+  "slug": "kiln-queue-pickup-ledger-notion",
+  "name": "Kiln Queue & Pickup Ledger — Notion Blueprint for Community Pottery Studios",
+  "price_usd": 12,
+  "pain_point": "In a shared pottery studio the kiln queue lives on clipboards: whose pieces are these, is that bowl dry, which load does low-fire clay belong in, who owes firing fees, and why has a vase sat on the pickup shelf for three weeks? Shelf units fill each load (NEARLY FULL at 85%), and dry-check / maker-mark / cone-mismatch / pickup-overdue / balance gates flag problems before loading day. Notion blueprint + CSV seed data (not a one-click duplicate), free plan OK, US$12.",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/TtSd0"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/3b9be93f62"
+   }
+  ]
  }
 ]
