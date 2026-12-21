@@ -2403,5 +2403,22 @@
         "url": "https://ko-fi.com/s/ddad82be37"
       }
     ]
+  },
+  {
+    "slug": "home-daycare-ledger-notion",
+    "name": "Home Daycare Ledger — Notion Blueprint for Family Childcare Providers — Attendance, Tuition Balances, Immunization-Record Due Dates & Inspection Shelf (Blueprint + CSV)",
+    "price_usd": 11,
+    "pain_point": "Home daycare providers run attendance, tuition balances, immunization-record due dates and licensing documents on paper sign-in sheets and notebooks. This Notion blueprint + CSV seed puts four linked databases on one private page: a Monday money check for who still owes tuition, a record watch for immunization records due within 30 days, an inspection shelf for missing licensing documents, and a waitlist-fit view by schedule. US$11 one-time, free Notion plan, honestly a build blueprint — not a one-click duplicate link.",
+    "type": "notion-template",
+    "links": [
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/d5cbK"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/d0e7ed6e10"
+      }
+    ]
   }
 ]
