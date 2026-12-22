@@ -2594,5 +2594,26 @@
         "url": "https://ko-fi.com/s/69e5230833"
       }
     ]
+  },
+  {
+    "slug": "sealcoat-quote-guard",
+    "name": "Sealcoat Quote Guard — Asphalt Sealcoating Pricing Calculator (Offline, One-Time US$11)",
+    "price_usd": 11,
+    "pain_point": "A smooth previously-sealed driveway and a porous never-sealed one at the same square footage are different jobs — the porous surface can drink twice the sealer. Sealcoat Quote Guard prices the surface in front of you: smooth/weathered/porous tier coverage, whole-pail rounding with waste buffer, crack fill by the linear foot, oil-spot primer by the spot and patching as separate customer lines, crew/trips/wear, overhead, target margin and a minimum ticket, plus a SAFE / THIN / LOSS verdict on your gut $/sq ft and a copy-ready quote summary. One offline file, no account, no spreadsheet, no monthly subscription. US$11 one-time.",
+    "type": "small-tool",
+    "links": [
+      {
+        "platform": "Gumroad",
+        "url": "https://jungluchan.gumroad.com/l/vqbefw"
+      },
+      {
+        "platform": "Payhip",
+        "url": "https://payhip.com/b/eRbmX"
+      },
+      {
+        "platform": "Ko-fi",
+        "url": "https://ko-fi.com/s/17d7ac07d9"
+      }
+    ]
   }
 ]
