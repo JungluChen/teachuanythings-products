@@ -2505,5 +2505,22 @@
     "url": "https://ko-fi.com/s/a739e0b463"
    }
   ]
+ },
+ {
+  "slug": "pitch-ledger-notion",
+  "name": "Pitch Ledger — Notion Blueprint for Food Truck Owners — Event Go/No-Go, Permit Clock & Commissary Prep (Blueprint + CSV)",
+  "price_usd": 12,
+  "pain_point": "A food truck loses money saying yes to the wrong pitch: a $450 festival fee plus 10% of gross, crew hours nobody counted, commissary prep, food binned after rain, and a health permit lapsing before the best Saturday. This Notion blueprint + CSV seed data puts the four decisions on one page: event go/no-go with combined flat + % fee, fee share of gross with a 15% renegotiate gate, break-even covers and expected net counting every crew hour (prep, drive, service, cleanup); a permit clock flagging renewals inside their real lead time; commissary prep par levels; and a waste/86 log. Pitch decisions only — no bloated truck OS, no POS sync. Honestly a build blueprint + CSV, not a one-click duplicate; free Notion plan is enough. US$12 one-time.",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/86A3O"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/6527a934b9"
+   }
+  ]
  }
 ]
