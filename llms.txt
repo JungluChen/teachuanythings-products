@@ -105,6 +105,7 @@ Small ready-to-use digital tools, Notion blueprint templates and original intera
 - [Turnover Ledger — Notion Blueprint for Short-Term Rental Hosts](https://jungluchen.github.io/teachuanythings-products/products/turnover-ledger-notion/): Turnover Ledger is a Notion blueprint template, delivered as an instant digital download for US$13. Includes a step-by-step tutorial.
 - [Pitch Ledger — Notion Blueprint for Food Truck Owners — Event Go/No-Go, Permit Clock & Commissary Prep (Blueprint + CSV)](https://jungluchen.github.io/teachuanythings-products/products/pitch-ledger-notion/): Pitch Ledger is a Notion blueprint template, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
 - [Groom Route Ledger — Notion Blueprint for Mobile Dog Groomers — Route Density, Rebook Clock & Deposit Gate (Blueprint + CSV)](https://jungluchen.github.io/teachuanythings-products/products/groom-route-ledger-notion/): Groom Route Ledger is a Notion blueprint template, delivered as an instant digital download for US$12. Includes a step-by-step tutorial.
+- [Tank Ledger — Notion Blueprint for Septic Pumping & Inspection (Blueprint + CSV)](https://jungluchen.github.io/teachuanythings-products/products/tank-ledger-notion/): Tank Ledger is a Notion blueprint template, delivered as an instant digital download for US$11. Includes a step-by-step tutorial.
 
 ## Taiwan Exam Drills (台灣教材)
 
