@@ -2539,5 +2539,22 @@
     "url": "https://ko-fi.com/s/b015062bda"
    }
   ]
+ },
+ {
+  "slug": "epoxy-quote-guard",
+  "name": "Epoxy Quote Guard — Garage Floor Coating Pricing Calculator (Offline, One-Time US$12)",
+  "price_usd": 12,
+  "pain_point": "Epoxy contractors lose money quoting a flat price per square foot: a clean bare slab and a 20-year-old oil-stained garage price the same, so grinding, degreasing, crack repair and moisture mitigation come out of margin. Epoxy Quote Guard prices prep and coating as separate buckets — floor plus cove area, material cost with waste buffer, base/topcoat kits and flake pounds rounded up to whole purchases, mitigation only when the moisture test fails, overhead, target margin and minimum charge — then checks your gut $/sq ft with a SAFE/THIN/LOSS verdict and a copy-ready quote summary. One offline file, no account, no spreadsheet. US$12 one-time.",
+  "type": "small-tool",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/v58Pn"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/fbce3b8e1f"
+   }
+  ]
  }
 ]
