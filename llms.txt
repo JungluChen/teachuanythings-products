@@ -55,6 +55,7 @@ Small ready-to-use digital tools, Notion blueprint templates and original intera
 - [Lawn Mow Quote Guard — Price the Yard by Time, Drive and Minimum (Offline, No Spreadsheet)](https://jungluchen.github.io/teachuanythings-products/products/lawn-mow-quote-guard/): Lawn Mow Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$11. Includes a step-by-step tutorial.
 - [Pane Quote Guard — Window Cleaning Pricing Calculator (Offline, No Spreadsheet)](https://jungluchen.github.io/teachuanythings-products/products/pane-quote-guard/): Pane Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$9. Includes a step-by-step tutorial.
 - [Carpet Quote Guard — Carpet Cleaning Pricing Calculator (Offline, No Spreadsheet)](https://jungluchen.github.io/teachuanythings-products/products/carpet-quote-guard/): Carpet Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$10. Includes a step-by-step tutorial.
+- [Mulch Quote Guard — Mulch Installation Pricing Calculator (Offline, No Spreadsheet)](https://jungluchen.github.io/teachuanythings-products/products/mulch-quote-guard/): Mulch Quote Guard is a ready-to-use digital tool, delivered as an instant digital download for US$10. Includes a step-by-step tutorial.
 
 ## Notion Templates (Notion 模板)
 
