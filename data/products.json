@@ -2556,5 +2556,22 @@
     "url": "https://ko-fi.com/s/fbce3b8e1f"
    }
   ]
+ },
+ {
+  "slug": "groom-route-ledger-notion",
+  "name": "Groom Route Ledger — Notion Blueprint for Mobile Dog Groomers — Route Density, Rebook Clock & Deposit Gate (Blueprint + CSV)",
+  "price_usd": 12,
+  "pain_point": "Mobile groomers rarely lose money at the table — the money leaks between stops: scattered routes, drive and setup time nobody priced, a matted coat booked into a bath slot, a no-show after a long drive, and regulars drifting from a 6-week rhythm to 10. Groom Route Ledger judges a route day before you drive it (paid grooming minutes per route hour, scattered-route gate, expected net counting drive/setup/clean-down), plus a per-dog rebook clock, a deposit gate for first/large/long grooms, a vaccination-record date flag and van stock par levels. Blueprint + CSV seed data, honestly labelled not a one-click duplicate; free Notion plan. US$12 one-time.",
+  "type": "notion-template",
+  "links": [
+   {
+    "platform": "Payhip",
+    "url": "https://payhip.com/b/TgYNE"
+   },
+   {
+    "platform": "Ko-fi",
+    "url": "https://ko-fi.com/s/0bf927ca1e"
+   }
+  ]
  }
 ]
